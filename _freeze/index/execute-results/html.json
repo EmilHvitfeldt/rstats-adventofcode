@@ -1,0 +1,15 @@
+{
+  "hash": "9228d8e772264d97d4a4d245001bed30",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"R Advent Of Code\"\ndescription: \"Emil Hvitfeldt's solutions\"\n---\n\nThis website is created using the [emilhvitfeldt/rstats-adventofcode](https://github.com/emilhvitfeldt/rstats-adventofcode) repository. I try to save all my solution in one place here.\n\nI don't have any rules I follow. I will end up doing most solutions using base R because of the nature of the problems. I will be using both `purrr` and `stringr` when the need comes up, I don't hate myself. I'm here to write code and have fun doing it.\n\n# Completion\n\n\n::: {.cell}\n::: {.cell-output-display}\n\n\n|Day |2015 |2016 |2017 |2018 |2019 |2020 |2021 |2022 |2023 |2024 |2025 |\n|:---|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|\n|1   |**   |**   |**   |**   |**   |**   |**   |**   |**   |**   |**   |\n|2   |**   |**   |**   |**   |     |**   |**   |**   |**   |**   |**   |\n|3   |**   |**   |**   |**   |     |**   |**   |**   |**   |**   |**   |\n|4   |**   |**   |**   |**   |**   |**   |**   |**   |**   |**   |**   |\n|5   |**   |**   |**   |**   |     |**   |**   |**   |**   |**   |**   |\n|6   |**   |**   |**   |**   |     |**   |**   |**   |     |     |**   |\n|7   |**   |**   |**   |*    |     |**   |**   |**   |     |     |     |\n|8   |**   |**   |**   |     |     |**   |**   |**   |     |     |     |\n|9   |**   |**   |**   |     |     |**   |**   |     |     |     |     |\n|10  |**   |**   |     |     |     |**   |**   |*    |     |     |     |\n|11  |**   |     |     |     |     |**   |**   |     |     |     |     |\n|12  |**   |**   |     |     |     |**   |**   |     |     |     |     |\n|13  |**   |**   |     |     |     |**   |**   |     |     |     |     |\n|14  |**   |**   |     |     |     |*    |**   |     |     |     |     |\n|15  |**   |**   |     |     |     |*    |     |     |     |     |     |\n|16  |**   |**   |     |     |     |**   |     |     |     |     |     |\n|17  |**   |     |     |     |     |**   |     |     |     |     |     |\n|18  |**   |**   |     |     |     |**   |     |     |     |     |     |\n|19  |**   |**   |     |     |     |**   |     |     |     |     |     |\n|20  |**   |**   |     |     |     |**   |     |     |     |     |     |\n|21  |**   |**   |     |     |     |**   |     |     |     |     |     |\n|22  |     |*    |     |     |     |**   |     |     |     |     |     |\n|23  |**   |     |     |     |     |**   |     |     |     |     |     |\n|24  |**   |     |     |     |     |**   |     |     |     |     |     |\n|25  |*    |     |     |     |     |*    |     |     |     |     |     |\n\n\n:::\n:::\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
