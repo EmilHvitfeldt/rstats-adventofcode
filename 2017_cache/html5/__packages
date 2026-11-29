@@ -2,3 +2,16 @@ knitr
 tictoc
 purrr
 stringr
+magrittr
+dplyr
+tidyr
+numbers
+bit
+bit64
+ggplot2
+combinat
+tidyverse
+tibble
+readr
+forcats
+lubridate

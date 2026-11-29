@@ -20,8 +20,9 @@
 
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
+html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -32,7 +33,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -2472,7 +2473,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     color: var(--hover-color, white);
   }</style>
   <!--/radix_placeholder_distill-->
-  <script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+  <script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
   <link href="site_libs/panelset-0.3.0/panelset.css" rel="stylesheet" />
   <script src="site_libs/panelset-0.3.0/panelset.js"></script>
   <script src="site_libs/popper-2.6.0/popper.min.js"></script>
@@ -2513,6 +2514,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <a href="2022.html">2022</a>
 <a href="2023.html">2023</a>
 <a href="2024.html">2024</a>
+<a href="2025.html">2025</a>
 </div>
 <div class="nav-right">
 <a href="javascript:void(0);" class="nav-toggle">&#9776;</a>
@@ -2580,7 +2582,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
-<pre><code>0.076 sec elapsed</code></pre>
+<pre><code>0.057 sec elapsed</code></pre>
 </div>
 <h2 id="part-2">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2592,13 +2594,13 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  show_col_types <span class='op'>=</span> <span class='cn'>FALSE</span></span>
 <span><span class='op'>)</span></span>
 <span></span>
-<span><span class='va'>counts</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/table.html'>table</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>$</span><span class='va'>X2</span><span class='op'>)</span><span class='op'>[</span><span class='fu'><a href='https://rdrr.io/r/base/character.html'>as.character</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>$</span><span class='va'>X1</span><span class='op'>)</span><span class='op'>]</span></span>
+<span><span class='va'>counts</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://bit64.r-lib.org/reference/table.html'>table</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>$</span><span class='va'>X2</span><span class='op'>)</span><span class='op'>[</span><span class='fu'><a href='https://rdrr.io/r/base/character.html'>as.character</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>$</span><span class='va'>X1</span><span class='op'>)</span><span class='op'>]</span></span>
 <span></span>
 <span><span class='fu'><a href='https://rdrr.io/r/base/sum.html'>sum</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/MathFun.html'>abs</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>$</span><span class='va'>X1</span> <span class='op'>*</span> <span class='va'>counts</span><span class='op'>)</span>, na.rm <span class='op'>=</span> <span class='cn'>TRUE</span><span class='op'>)</span></span></code></pre>
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
-<pre><code>0.005 sec elapsed</code></pre>
+<pre><code>0.002 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-2" class="panel-name panel">
@@ -2627,7 +2629,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
-<pre><code>0.033 sec elapsed</code></pre>
+<pre><code>0.008 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-1">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2664,7 +2666,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
-<pre><code>0.024 sec elapsed</code></pre>
+<pre><code>0.015 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-3" class="panel-name panel">
@@ -2685,7 +2687,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
-<pre><code>0.024 sec elapsed</code></pre>
+<pre><code>0.004 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-2">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2704,7 +2706,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
-<pre><code>0.015 sec elapsed</code></pre>
+<pre><code>0.003 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-4" class="panel-name panel">
@@ -2716,7 +2718,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='va'>lines</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/readLines.html'>readLines</a></span><span class='op'>(</span><span class='va'>path</span><span class='op'>)</span></span>
 <span>  <span class='va'>tokens</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/strsplit.html'>strsplit</a></span><span class='op'>(</span><span class='va'>lines</span>, <span class='va'>sep</span><span class='op'>)</span></span>
 <span>  <span class='va'>token_lengths</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/lengths.html'>lengths</a></span><span class='op'>(</span><span class='va'>tokens</span><span class='op'>)</span></span>
-<span>  <span class='va'>res</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/matrix.html'>matrix</a></span><span class='op'>(</span><span class='va'>fill</span>, nrow <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/length.html'>length</a></span><span class='op'>(</span><span class='va'>lines</span><span class='op'>)</span>, ncol <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/Extremes.html'>max</a></span><span class='op'>(</span><span class='va'>token_lengths</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='va'>res</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://bit64.r-lib.org/reference/matrix64.html'>matrix</a></span><span class='op'>(</span><span class='va'>fill</span>, nrow <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/length.html'>length</a></span><span class='op'>(</span><span class='va'>lines</span><span class='op'>)</span>, ncol <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/Extremes.html'>max</a></span><span class='op'>(</span><span class='va'>token_lengths</span><span class='op'>)</span><span class='op'>)</span></span>
 <span></span>
 <span>  <span class='kw'>for</span> <span class='op'>(</span><span class='va'>i</span> <span class='kw'>in</span> <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq_along</a></span><span class='op'>(</span><span class='va'>lines</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>    <span class='va'>res</span><span class='op'>[</span><span class='va'>i</span>, <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq_len</a></span><span class='op'>(</span><span class='va'>token_lengths</span><span class='op'>[</span><span class='va'>i</span><span class='op'>]</span><span class='op'>)</span><span class='op'>]</span> <span class='op'>&lt;-</span> <span class='fu'>type</span><span class='op'>(</span><span class='va'>tokens</span><span class='op'>[[</span><span class='va'>i</span><span class='op'>]</span><span class='op'>]</span><span class='op'>)</span></span>
@@ -2746,7 +2748,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
-<pre><code>0.119 sec elapsed</code></pre>
+<pre><code>0.066 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-3">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2755,7 +2757,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='va'>lines</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/readLines.html'>readLines</a></span><span class='op'>(</span><span class='va'>path</span><span class='op'>)</span></span>
 <span>  <span class='va'>tokens</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/strsplit.html'>strsplit</a></span><span class='op'>(</span><span class='va'>lines</span>, <span class='va'>sep</span><span class='op'>)</span></span>
 <span>  <span class='va'>token_lengths</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/lengths.html'>lengths</a></span><span class='op'>(</span><span class='va'>tokens</span><span class='op'>)</span></span>
-<span>  <span class='va'>res</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/matrix.html'>matrix</a></span><span class='op'>(</span><span class='va'>fill</span>, nrow <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/length.html'>length</a></span><span class='op'>(</span><span class='va'>lines</span><span class='op'>)</span>, ncol <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/Extremes.html'>max</a></span><span class='op'>(</span><span class='va'>token_lengths</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='va'>res</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://bit64.r-lib.org/reference/matrix64.html'>matrix</a></span><span class='op'>(</span><span class='va'>fill</span>, nrow <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/length.html'>length</a></span><span class='op'>(</span><span class='va'>lines</span><span class='op'>)</span>, ncol <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/Extremes.html'>max</a></span><span class='op'>(</span><span class='va'>token_lengths</span><span class='op'>)</span><span class='op'>)</span></span>
 <span></span>
 <span>  <span class='kw'>for</span> <span class='op'>(</span><span class='va'>i</span> <span class='kw'>in</span> <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq_along</a></span><span class='op'>(</span><span class='va'>lines</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>    <span class='va'>res</span><span class='op'>[</span><span class='va'>i</span>, <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq_len</a></span><span class='op'>(</span><span class='va'>token_lengths</span><span class='op'>[</span><span class='va'>i</span><span class='op'>]</span><span class='op'>)</span><span class='op'>]</span> <span class='op'>&lt;-</span> <span class='fu'>type</span><span class='op'>(</span><span class='va'>tokens</span><span class='op'>[[</span><span class='va'>i</span><span class='op'>]</span><span class='op'>]</span><span class='op'>)</span></span>
@@ -2788,7 +2790,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='va'>valid</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"MMSS"</span>, <span class='st'>"MSSM"</span>, <span class='st'>"SSMM"</span>, <span class='st'>"SMMS"</span><span class='op'>)</span></span>
 <span></span>
 <span></span>
-<span>  <span class='kw'>if</span> <span class='op'>(</span><span class='va'>x_values</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>valid</span><span class='op'>)</span> <span class='op'>{</span></span>
+<span>  <span class='kw'>if</span> <span class='op'>(</span><span class='va'>x_values</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>valid</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>    <span class='va'>count</span> <span class='op'>&lt;-</span> <span class='va'>count</span> <span class='op'>+</span> <span class='fl'>1</span></span>
 <span>  <span class='op'>}</span></span>
 <span><span class='op'>}</span></span>
@@ -2797,7 +2799,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
-<pre><code>0.117 sec elapsed</code></pre>
+<pre><code>0.102 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-5" class="panel-name panel">
@@ -2817,7 +2819,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='fu'><a href='https://rdrr.io/r/base/lapply.html'>lapply</a></span><span class='op'>(</span><span class='va'>as.integer</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='va'>pass_rule</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>rule</span>, <span class='va'>update</span><span class='op'>)</span> <span class='op'>{</span></span>
-<span>  <span class='va'>order</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/diff.html'>diff</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>match</a></span><span class='op'>(</span><span class='va'>rule</span>, <span class='va'>update</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='va'>order</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/diff.html'>diff</a></span><span class='op'>(</span><span class='fu'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>match</a></span><span class='op'>(</span><span class='va'>rule</span>, <span class='va'>update</span><span class='op'>)</span><span class='op'>)</span></span>
 <span></span>
 <span>  <span class='fu'><a href='https://rdrr.io/r/base/NA.html'>is.na</a></span><span class='op'>(</span><span class='va'>order</span><span class='op'>)</span> <span class='op'>||</span> <span class='va'>order</span> <span class='op'>&gt;</span> <span class='fl'>0</span></span>
 <span><span class='op'>}</span></span>
@@ -2840,7 +2842,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
-<pre><code>0.812 sec elapsed</code></pre>
+<pre><code>0.49 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-4">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2857,7 +2859,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='fu'><a href='https://rdrr.io/r/base/lapply.html'>lapply</a></span><span class='op'>(</span><span class='va'>as.integer</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='va'>pass_rule</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>rule</span>, <span class='va'>update</span><span class='op'>)</span> <span class='op'>{</span></span>
-<span>  <span class='va'>order</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/diff.html'>diff</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>match</a></span><span class='op'>(</span><span class='va'>rule</span>, <span class='va'>update</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='va'>order</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/diff.html'>diff</a></span><span class='op'>(</span><span class='fu'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>match</a></span><span class='op'>(</span><span class='va'>rule</span>, <span class='va'>update</span><span class='op'>)</span><span class='op'>)</span></span>
 <span></span>
 <span>  <span class='fu'><a href='https://rdrr.io/r/base/NA.html'>is.na</a></span><span class='op'>(</span><span class='va'>order</span><span class='op'>)</span> <span class='op'>||</span> <span class='va'>order</span> <span class='op'>&gt;</span> <span class='fl'>0</span></span>
 <span><span class='op'>}</span></span>
@@ -2876,7 +2878,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span><span class='va'>uncorrect</span> <span class='op'>&lt;-</span> <span class='va'>updates</span><span class='op'>[</span><span class='op'>!</span><span class='va'>which_passes</span><span class='op'>]</span></span>
 <span></span>
 <span><span class='va'>fix_order</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>rule</span>, <span class='va'>update</span><span class='op'>)</span> <span class='op'>{</span></span>
-<span>  <span class='va'>matches</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>match</a></span><span class='op'>(</span><span class='va'>rule</span>, <span class='va'>update</span><span class='op'>)</span></span>
+<span>  <span class='va'>matches</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>match</a></span><span class='op'>(</span><span class='va'>rule</span>, <span class='va'>update</span><span class='op'>)</span></span>
 <span>  <span class='va'>before</span> <span class='op'>&lt;-</span> <span class='va'>matches</span><span class='op'>[</span><span class='fl'>1</span><span class='op'>]</span></span>
 <span>  <span class='va'>after</span> <span class='op'>&lt;-</span> <span class='va'>matches</span><span class='op'>[</span><span class='fl'>2</span><span class='op'>]</span></span>
 <span>  </span>
@@ -2908,7 +2910,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
-<pre><code>2.77 sec elapsed</code></pre>
+<pre><code>1.712 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-6" class="panel-name panel">

@@ -20,8 +20,9 @@
 
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
+html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -32,7 +33,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -2472,7 +2473,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     color: var(--hover-color, white);
   }</style>
   <!--/radix_placeholder_distill-->
-  <script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+  <script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
   <link href="site_libs/panelset-0.3.0/panelset.css" rel="stylesheet" />
   <script src="site_libs/panelset-0.3.0/panelset.js"></script>
   <script src="site_libs/popper-2.6.0/popper.min.js"></script>
@@ -2513,6 +2514,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <a href="2022.html">2022</a>
 <a href="2023.html">2023</a>
 <a href="2024.html">2024</a>
+<a href="2025.html">2025</a>
 </div>
 <div class="nav-right">
 <a href="javascript:void(0);" class="nav-toggle">&#9776;</a>
@@ -2569,7 +2571,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 691771</code></pre>
-<pre><code>0.01 sec elapsed</code></pre>
+<pre><code>0.008 sec elapsed</code></pre>
 </div>
 <h2 id="part-2">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2593,7 +2595,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 232508760</code></pre>
-<pre><code>0.043 sec elapsed</code></pre>
+<pre><code>0.023 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-2" class="panel-name panel">
@@ -2619,7 +2621,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 439</code></pre>
-<pre><code>0.078 sec elapsed</code></pre>
+<pre><code>0.025 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-1">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2645,7 +2647,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 584</code></pre>
-<pre><code>0.063 sec elapsed</code></pre>
+<pre><code>0.026 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-3" class="panel-name panel">
@@ -2686,7 +2688,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>elt 
 214 </code></pre>
-<pre><code>0.017 sec elapsed</code></pre>
+<pre><code>0.008 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-2">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2729,7 +2731,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 8336352024</code></pre>
-<pre><code>0.016 sec elapsed</code></pre>
+<pre><code>0.003 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-4" class="panel-name panel">
@@ -2748,14 +2750,14 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span><span class='va'>matches</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"byr"</span>, <span class='st'>"iyr"</span>, <span class='st'>"eyr"</span>, <span class='st'>"hgt"</span>, <span class='st'>"hcl"</span>, <span class='st'>"ecl"</span>, <span class='st'>"pid"</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='va'>valid</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://stringr.tidyverse.org/reference/str_extract.html'>str_extract_all</a></span><span class='op'>(</span><span class='va'>passports</span>, <span class='fu'><a href='https://rdrr.io/r/base/paste.html'>paste0</a></span><span class='op'>(</span><span class='va'>matches</span>, collapse <span class='op'>=</span> <span class='st'>"|"</span><span class='op'>)</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_lgl</a></span><span class='op'>(</span><span class='op'>~</span><span class='fu'><a href='https://rdrr.io/r/base/all.html'>all</a></span><span class='op'>(</span><span class='va'>matches</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>.x</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_lgl</a></span><span class='op'>(</span><span class='op'>~</span><span class='fu'><a href='https://rdrr.io/r/base/all.html'>all</a></span><span class='op'>(</span><span class='va'>matches</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>.x</span><span class='op'>)</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='fu'><a href='https://rdrr.io/r/base/sum.html'>sum</a></span><span class='op'>(</span><span class='va'>valid</span><span class='op'>)</span></span></code></pre>
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 182</code></pre>
-<pre><code>0.013 sec elapsed</code></pre>
+<pre><code>0.002 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-3">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2771,7 +2773,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span><span class='va'>matches</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"byr"</span>, <span class='st'>"iyr"</span>, <span class='st'>"eyr"</span>, <span class='st'>"hgt"</span>, <span class='st'>"hcl"</span>, <span class='st'>"ecl"</span>, <span class='st'>"pid"</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='va'>valid</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://stringr.tidyverse.org/reference/str_extract.html'>str_extract_all</a></span><span class='op'>(</span><span class='va'>passports</span>, <span class='fu'><a href='https://rdrr.io/r/base/paste.html'>paste0</a></span><span class='op'>(</span><span class='va'>matches</span>, collapse <span class='op'>=</span> <span class='st'>"|"</span><span class='op'>)</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_lgl</a></span><span class='op'>(</span><span class='op'>~</span><span class='fu'><a href='https://rdrr.io/r/base/all.html'>all</a></span><span class='op'>(</span><span class='va'>matches</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>.x</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_lgl</a></span><span class='op'>(</span><span class='op'>~</span><span class='fu'><a href='https://rdrr.io/r/base/all.html'>all</a></span><span class='op'>(</span><span class='va'>matches</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>.x</span><span class='op'>)</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='va'>create_list</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>x</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>  <span class='va'>x</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://stringr.tidyverse.org/reference/str_split.html'>str_split</a></span><span class='op'>(</span><span class='va'>x</span>, <span class='st'>"[ \n]"</span><span class='op'>)</span><span class='op'>[[</span><span class='fl'>1</span><span class='op'>]</span><span class='op'>]</span></span>
@@ -2796,7 +2798,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='va'>unit</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://stringr.tidyverse.org/reference/str_remove.html'>str_remove</a></span><span class='op'>(</span><span class='va'>x</span>, <span class='st'>"[0-9]+"</span><span class='op'>)</span></span>
 <span></span>
 <span>  <span class='fu'><a href='https://dplyr.tidyverse.org/reference/if_else.html'>if_else</a></span><span class='op'>(</span></span>
-<span>    <span class='va'>unit</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"in"</span>, <span class='st'>"cm"</span><span class='op'>)</span>,</span>
+<span>    <span class='va'>unit</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"in"</span>, <span class='st'>"cm"</span><span class='op'>)</span>,</span>
 <span>    <span class='fu'><a href='https://dplyr.tidyverse.org/reference/if_else.html'>if_else</a></span><span class='op'>(</span></span>
 <span>      <span class='va'>unit</span> <span class='op'>==</span> <span class='st'>"in"</span>,</span>
 <span>      <span class='va'>value</span> <span class='op'>&gt;=</span> <span class='fl'>59</span> <span class='op'>&amp;</span> <span class='va'>value</span> <span class='op'>&lt;=</span> <span class='fl'>76</span>,</span>
@@ -2811,7 +2813,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span><span class='op'>}</span></span>
 <span></span>
 <span><span class='va'>check_ecl</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>x</span><span class='op'>)</span> <span class='op'>{</span></span>
-<span>  <span class='va'>x</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"amb"</span>, <span class='st'>"blu"</span>, <span class='st'>"brn"</span>, <span class='st'>"gry"</span>, <span class='st'>"grn"</span>, <span class='st'>"hzl"</span>, <span class='st'>"oth"</span><span class='op'>)</span></span>
+<span>  <span class='va'>x</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"amb"</span>, <span class='st'>"blu"</span>, <span class='st'>"brn"</span>, <span class='st'>"gry"</span>, <span class='st'>"grn"</span>, <span class='st'>"hzl"</span>, <span class='st'>"oth"</span><span class='op'>)</span></span>
 <span><span class='op'>}</span></span>
 <span></span>
 <span><span class='va'>check_pid</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>x</span><span class='op'>)</span> <span class='op'>{</span></span>
@@ -2835,7 +2837,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 109</code></pre>
-<pre><code>0.093 sec elapsed</code></pre>
+<pre><code>0.024 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-5" class="panel-name panel">
@@ -2855,7 +2857,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 888</code></pre>
-<pre><code>0.006 sec elapsed</code></pre>
+<pre><code>0.002 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-4">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2872,7 +2874,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 522</code></pre>
-<pre><code>0.007 sec elapsed</code></pre>
+<pre><code>0.001 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-6" class="panel-name panel">
@@ -2898,7 +2900,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 6542</code></pre>
-<pre><code>1.752 sec elapsed</code></pre>
+<pre><code>0.043 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-5">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2924,7 +2926,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 3299</code></pre>
-<pre><code>0.103 sec elapsed</code></pre>
+<pre><code>0.029 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-7" class="panel-name panel">
@@ -2961,7 +2963,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 238</code></pre>
-<pre><code>5.546 sec elapsed</code></pre>
+<pre><code>2.795 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-6">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -2986,7 +2988,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 82930</code></pre>
-<pre><code>0.016 sec elapsed</code></pre>
+<pre><code>0.005 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-8" class="panel-name panel">
@@ -3036,7 +3038,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 1654</code></pre>
-<pre><code>0.224 sec elapsed</code></pre>
+<pre><code>0.013 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-7">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -3098,7 +3100,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 833</code></pre>
-<pre><code>17.011 sec elapsed</code></pre>
+<pre><code>0.651 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-9" class="panel-name panel">
@@ -3111,7 +3113,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span><span class='va'>i</span> <span class='op'>&lt;-</span> <span class='fl'>1</span></span>
 <span></span>
 <span><span class='kw'>repeat</span> <span class='op'>{</span></span>
-<span>  <span class='va'>sums</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/colSums.html'>colSums</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/pkg/combinat/man/combn.html'>combn</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>[</span><span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='va'>i</span>, <span class='va'>i</span> <span class='op'>+</span> <span class='fl'>24</span><span class='op'>)</span><span class='op'>]</span>, <span class='fl'>2</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='va'>sums</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://bit64.r-lib.org/reference/matrix64.html'>colSums</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/pkg/combinat/man/combn.html'>combn</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>[</span><span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='va'>i</span>, <span class='va'>i</span> <span class='op'>+</span> <span class='fl'>24</span><span class='op'>)</span><span class='op'>]</span>, <span class='fl'>2</span><span class='op'>)</span><span class='op'>)</span></span>
 <span>  <span class='kw'>if</span><span class='op'>(</span><span class='op'>!</span><span class='fu'><a href='https://rdrr.io/r/base/any.html'>any</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>[</span><span class='va'>i</span> <span class='op'>+</span> <span class='fl'>25</span><span class='op'>]</span> <span class='op'>==</span> <span class='va'>sums</span><span class='op'>)</span><span class='op'>)</span> <span class='kw'>break</span></span>
 <span>  <span class='va'>i</span> <span class='op'>&lt;-</span> <span class='va'>i</span> <span class='op'>+</span> <span class='fl'>1</span></span>
 <span><span class='op'>}</span></span>
@@ -3121,7 +3123,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 1930745883</code></pre>
-<pre><code>0.162 sec elapsed</code></pre>
+<pre><code>0.073 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-8">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -3131,7 +3133,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span><span class='va'>i</span> <span class='op'>&lt;-</span> <span class='fl'>1</span></span>
 <span></span>
 <span><span class='kw'>repeat</span> <span class='op'>{</span></span>
-<span>  <span class='va'>sums</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/colSums.html'>colSums</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/pkg/combinat/man/combn.html'>combn</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>[</span><span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='va'>i</span>, <span class='va'>i</span> <span class='op'>+</span> <span class='fl'>24</span><span class='op'>)</span><span class='op'>]</span>, <span class='fl'>2</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='va'>sums</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://bit64.r-lib.org/reference/matrix64.html'>colSums</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/pkg/combinat/man/combn.html'>combn</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>[</span><span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='va'>i</span>, <span class='va'>i</span> <span class='op'>+</span> <span class='fl'>24</span><span class='op'>)</span><span class='op'>]</span>, <span class='fl'>2</span><span class='op'>)</span><span class='op'>)</span></span>
 <span>  <span class='kw'>if</span><span class='op'>(</span><span class='op'>!</span><span class='fu'><a href='https://rdrr.io/r/base/any.html'>any</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>[</span><span class='va'>i</span> <span class='op'>+</span> <span class='fl'>25</span><span class='op'>]</span> <span class='op'>==</span> <span class='va'>sums</span><span class='op'>)</span><span class='op'>)</span> <span class='kw'>break</span></span>
 <span>  <span class='va'>i</span> <span class='op'>&lt;-</span> <span class='va'>i</span> <span class='op'>+</span> <span class='fl'>1</span></span>
 <span><span class='op'>}</span></span>
@@ -3159,7 +3161,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 268878261</code></pre>
-<pre><code>1.353 sec elapsed</code></pre>
+<pre><code>0.515 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-10" class="panel-name panel">
@@ -3169,14 +3171,14 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <div class="sourceCode">
 <pre class="sourceCode r"><code class="sourceCode r"><span><span class='va'>input</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/integer.html'>as.integer</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/readLines.html'>readLines</a></span><span class='op'>(</span><span class='st'>"2020/10-input"</span><span class='op'>)</span><span class='op'>)</span></span>
 <span></span>
-<span><span class='va'>res</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/table.html'>table</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/diff.html'>diff</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/sort.html'>sort</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>)</span><span class='op'>)</span><span class='op'>)</span></span>
+<span><span class='va'>res</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://bit64.r-lib.org/reference/table.html'>table</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/diff.html'>diff</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/sort.html'>sort</a></span><span class='op'>(</span><span class='va'>input</span><span class='op'>)</span><span class='op'>)</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='fu'><a href='https://rdrr.io/r/base/prod.html'>prod</a></span><span class='op'>(</span><span class='va'>res</span> <span class='op'>+</span> <span class='fl'>1</span><span class='op'>)</span></span></code></pre>
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 1984</code></pre>
-<pre><code>0.002 sec elapsed</code></pre>
+<pre><code>0 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-9">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -3192,7 +3194,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 3543369523456</code></pre>
-<pre><code>0.002 sec elapsed</code></pre>
+<pre><code>0.001 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-11" class="panel-name panel">
@@ -3242,7 +3244,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 2113</code></pre>
-<pre><code>35.157 sec elapsed</code></pre>
+<pre><code>17.679 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-10">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -3318,7 +3320,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 1865</code></pre>
-<pre><code>18.343 sec elapsed</code></pre>
+<pre><code>7.436 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-12" class="panel-name panel">
@@ -3355,7 +3357,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 1496</code></pre>
-<pre><code>0.033 sec elapsed</code></pre>
+<pre><code>0.013 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-11">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -3391,7 +3393,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 63843</code></pre>
-<pre><code>0.024 sec elapsed</code></pre>
+<pre><code>0.012 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-13" class="panel-name panel">
@@ -3412,7 +3414,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 2845</code></pre>
-<pre><code>0.002 sec elapsed</code></pre>
+<pre><code>0.001 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-12">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -3442,7 +3444,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 487905974205117</code></pre>
-<pre><code>0.007 sec elapsed</code></pre>
+<pre><code>0.003 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-14" class="panel-name panel">
@@ -3482,7 +3484,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 15514035145260</code></pre>
-<pre><code>0.831 sec elapsed</code></pre>
+<pre><code>0.653 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-13">Part 2</h2>
 </section>
@@ -3508,7 +3510,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 929</code></pre>
-<pre><code>0.056 sec elapsed</code></pre>
+<pre><code>0.016 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-14">Part 2</h2>
 </section>
@@ -3532,7 +3534,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span><span class='va'>all_valid_values</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/unlist.html'>unlist</a></span><span class='op'>(</span><span class='va'>valid_values</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='va'>check_value</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>x</span>, <span class='va'>ref</span><span class='op'>)</span> <span class='op'>{</span></span>
-<span>  <span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_dbl</a></span><span class='op'>(</span><span class='va'>x</span>, <span class='op'>~</span> <span class='fu'><a href='https://rdrr.io/r/base/ifelse.html'>ifelse</a></span><span class='op'>(</span><span class='va'>.x</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>ref</span>, <span class='cn'>NA</span>, <span class='va'>.x</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_dbl</a></span><span class='op'>(</span><span class='va'>x</span>, <span class='op'>~</span> <span class='fu'><a href='https://rdrr.io/r/base/ifelse.html'>ifelse</a></span><span class='op'>(</span><span class='va'>.x</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>ref</span>, <span class='cn'>NA</span>, <span class='va'>.x</span><span class='op'>)</span><span class='op'>)</span></span>
 <span><span class='op'>}</span></span>
 <span></span>
 <span><span class='va'>wrong</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/apply.html'>apply</a></span><span class='op'>(</span><span class='va'>tickets</span>, <span class='fl'>2</span>, <span class='va'>check_value</span>, <span class='va'>all_valid_values</span><span class='op'>)</span></span>
@@ -3542,7 +3544,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 20060</code></pre>
-<pre><code>0.359 sec elapsed</code></pre>
+<pre><code>0.024 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-15">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -3562,15 +3564,15 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span><span class='va'>all_valid_values</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/unlist.html'>unlist</a></span><span class='op'>(</span><span class='va'>valid_values</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='va'>check_value</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>x</span>, <span class='va'>ref</span><span class='op'>)</span> <span class='op'>{</span></span>
-<span>  <span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_dbl</a></span><span class='op'>(</span><span class='va'>x</span>, <span class='op'>~</span> <span class='fu'><a href='https://rdrr.io/r/base/ifelse.html'>ifelse</a></span><span class='op'>(</span><span class='va'>.x</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>ref</span>, <span class='cn'>NA</span>, <span class='va'>.x</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_dbl</a></span><span class='op'>(</span><span class='va'>x</span>, <span class='op'>~</span> <span class='fu'><a href='https://rdrr.io/r/base/ifelse.html'>ifelse</a></span><span class='op'>(</span><span class='va'>.x</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>ref</span>, <span class='cn'>NA</span>, <span class='va'>.x</span><span class='op'>)</span><span class='op'>)</span></span>
 <span><span class='op'>}</span></span>
 <span></span>
 <span><span class='va'>wrong</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/apply.html'>apply</a></span><span class='op'>(</span><span class='va'>tickets</span>, <span class='fl'>2</span>, <span class='va'>check_value</span>, <span class='va'>all_valid_values</span><span class='op'>)</span></span>
 <span></span>
-<span><span class='va'>valid_ticket</span> <span class='op'>&lt;-</span> <span class='va'>tickets</span><span class='op'>[</span><span class='fu'><a href='https://rdrr.io/r/base/colSums.html'>rowSums</a></span><span class='op'>(</span><span class='op'>!</span><span class='fu'><a href='https://rdrr.io/r/base/NA.html'>is.na</a></span><span class='op'>(</span><span class='va'>wrong</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>==</span> <span class='fl'>0</span>, <span class='op'>]</span></span>
+<span><span class='va'>valid_ticket</span> <span class='op'>&lt;-</span> <span class='va'>tickets</span><span class='op'>[</span><span class='fu'><a href='https://bit64.r-lib.org/reference/matrix64.html'>rowSums</a></span><span class='op'>(</span><span class='op'>!</span><span class='fu'><a href='https://rdrr.io/r/base/NA.html'>is.na</a></span><span class='op'>(</span><span class='va'>wrong</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>==</span> <span class='fl'>0</span>, <span class='op'>]</span></span>
 <span></span>
 <span><span class='va'>can_be</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>x</span><span class='op'>)</span> <span class='op'>{</span></span>
-<span>  <span class='fu'><a href='https://rdrr.io/r/base/which.html'>which</a></span><span class='op'>(</span><span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_lgl</a></span><span class='op'>(</span><span class='va'>valid_values</span>, <span class='op'>~</span><span class='fu'><a href='https://rdrr.io/r/base/all.html'>all</a></span><span class='op'>(</span><span class='va'>x</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>.x</span><span class='op'>)</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='fu'><a href='https://rdrr.io/r/base/which.html'>which</a></span><span class='op'>(</span><span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_lgl</a></span><span class='op'>(</span><span class='va'>valid_values</span>, <span class='op'>~</span><span class='fu'><a href='https://rdrr.io/r/base/all.html'>all</a></span><span class='op'>(</span><span class='va'>x</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>.x</span><span class='op'>)</span><span class='op'>)</span><span class='op'>)</span></span>
 <span><span class='op'>}</span></span>
 <span></span>
 <span><span class='va'>pos</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/numeric.html'>numeric</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/length.html'>length</a></span><span class='op'>(</span><span class='va'>valid_values</span><span class='op'>)</span><span class='op'>)</span></span>
@@ -3599,7 +3601,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 2843534243843</code></pre>
-<pre><code>0.249 sec elapsed</code></pre>
+<pre><code>0.032 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-17" class="panel-name panel">
@@ -3635,7 +3637,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span></span>
 <span><span class='va'>next_state</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>x</span>, <span class='va'>nbs</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>  <span class='kw'>if</span> <span class='op'>(</span><span class='va'>x</span> <span class='op'>==</span> <span class='st'>"#"</span><span class='op'>)</span> <span class='op'>{</span></span>
-<span>    <span class='kw'>if</span> <span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/sum.html'>sum</a></span><span class='op'>(</span><span class='va'>nbs</span> <span class='op'>==</span> <span class='st'>"#"</span><span class='op'>)</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='fl'>2</span>, <span class='fl'>3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
+<span>    <span class='kw'>if</span> <span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/sum.html'>sum</a></span><span class='op'>(</span><span class='va'>nbs</span> <span class='op'>==</span> <span class='st'>"#"</span><span class='op'>)</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='fl'>2</span>, <span class='fl'>3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>      <span class='kw'><a href='https://rdrr.io/r/base/function.html'>return</a></span><span class='op'>(</span><span class='st'>"#"</span><span class='op'>)</span></span>
 <span>    <span class='op'>}</span> <span class='kw'>else</span> <span class='op'>{</span></span>
 <span>      <span class='kw'><a href='https://rdrr.io/r/base/function.html'>return</a></span><span class='op'>(</span><span class='st'>"."</span><span class='op'>)</span></span>
@@ -3659,7 +3661,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 280</code></pre>
-<pre><code>18.453 sec elapsed</code></pre>
+<pre><code>4.208 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-16">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -3699,7 +3701,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span></span>
 <span><span class='va'>next_state</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>x</span>, <span class='va'>nbs</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>  <span class='kw'>if</span> <span class='op'>(</span><span class='va'>x</span> <span class='op'>==</span> <span class='st'>"#"</span><span class='op'>)</span> <span class='op'>{</span></span>
-<span>    <span class='kw'>if</span> <span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/sum.html'>sum</a></span><span class='op'>(</span><span class='va'>nbs</span> <span class='op'>==</span> <span class='st'>"#"</span><span class='op'>)</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='fl'>2</span>, <span class='fl'>3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
+<span>    <span class='kw'>if</span> <span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/sum.html'>sum</a></span><span class='op'>(</span><span class='va'>nbs</span> <span class='op'>==</span> <span class='st'>"#"</span><span class='op'>)</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='fl'>2</span>, <span class='fl'>3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>      <span class='kw'><a href='https://rdrr.io/r/base/function.html'>return</a></span><span class='op'>(</span><span class='st'>"#"</span><span class='op'>)</span></span>
 <span>    <span class='op'>}</span> <span class='kw'>else</span> <span class='op'>{</span></span>
 <span>      <span class='kw'><a href='https://rdrr.io/r/base/function.html'>return</a></span><span class='op'>(</span><span class='st'>"."</span><span class='op'>)</span></span>
@@ -3723,7 +3725,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 1696</code></pre>
-<pre><code>442.808 sec elapsed</code></pre>
+<pre><code>117.842 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-18" class="panel-name panel">
@@ -3751,7 +3753,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 8298263963837</code></pre>
-<pre><code>0.014 sec elapsed</code></pre>
+<pre><code>0.006 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-17">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -3776,7 +3778,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 145575710203332</code></pre>
-<pre><code>0.01 sec elapsed</code></pre>
+<pre><code>0.004 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-19" class="panel-name panel">
@@ -3810,7 +3812,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 162</code></pre>
-<pre><code>0.115 sec elapsed</code></pre>
+<pre><code>0.051 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-18">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -3843,7 +3845,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 267</code></pre>
-<pre><code>0.282 sec elapsed</code></pre>
+<pre><code>0.095 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-20" class="panel-name panel">
@@ -3894,7 +3896,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 18482479935793</code></pre>
-<pre><code>0.227 sec elapsed</code></pre>
+<pre><code>0.062 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-19">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -3946,9 +3948,9 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='fu'><a href='https://dplyr.tidyverse.org/reference/pull.html'>pull</a></span><span class='op'>(</span><span class='va'>value</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='va'>non_middle</span> <span class='op'>&lt;-</span> <span class='va'>joints</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'><a href='https://dplyr.tidyverse.org/reference/filter.html'>filter</a></span><span class='op'>(</span><span class='op'>!</span><span class='va'>a</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>middle</span>, <span class='op'>!</span><span class='va'>b</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>middle</span><span class='op'>)</span></span>
+<span>  <span class='fu'><a href='https://dplyr.tidyverse.org/reference/filter.html'>filter</a></span><span class='op'>(</span><span class='op'>!</span><span class='va'>a</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>middle</span>, <span class='op'>!</span><span class='va'>b</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>middle</span><span class='op'>)</span></span>
 <span></span>
-<span><span class='va'>places</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/matrix.html'>matrix</a></span><span class='op'>(</span><span class='cn'>NA</span>, <span class='fl'>12</span>, <span class='fl'>12</span><span class='op'>)</span></span>
+<span><span class='va'>places</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://bit64.r-lib.org/reference/matrix64.html'>matrix</a></span><span class='op'>(</span><span class='cn'>NA</span>, <span class='fl'>12</span>, <span class='fl'>12</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='va'>used</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='op'>)</span></span>
 <span><span class='va'>round</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='op'>)</span></span>
@@ -3957,7 +3959,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='va'>round</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='va'>round</span>, <span class='va'>current</span><span class='op'>)</span></span>
 <span></span>
 <span>  <span class='va'>next_tile</span> <span class='op'>&lt;-</span> <span class='va'>non_middle</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>    <span class='fu'><a href='https://dplyr.tidyverse.org/reference/filter.html'>filter</a></span><span class='op'>(</span><span class='va'>a</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>current</span> <span class='op'>|</span> <span class='va'>b</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>current</span>, <span class='op'>!</span><span class='va'>a</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>used</span>, <span class='op'>!</span><span class='va'>b</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>used</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
+<span>    <span class='fu'><a href='https://dplyr.tidyverse.org/reference/filter.html'>filter</a></span><span class='op'>(</span><span class='va'>a</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>current</span> <span class='op'>|</span> <span class='va'>b</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>current</span>, <span class='op'>!</span><span class='va'>a</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>used</span>, <span class='op'>!</span><span class='va'>b</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>used</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>    <span class='fu'><a href='https://dplyr.tidyverse.org/reference/slice.html'>slice</a></span><span class='op'>(</span><span class='fl'>1</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>    <span class='fu'><a href='https://rdrr.io/r/base/unlist.html'>unlist</a></span><span class='op'>(</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>    <span class='fu'><a href='https://generics.r-lib.org/reference/setops.html'>setdiff</a></span><span class='op'>(</span><span class='va'>current</span><span class='op'>)</span></span>
@@ -3978,11 +3980,11 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span></span>
 <span>    <span class='va'>places</span><span class='op'>[</span><span class='va'>i</span>, <span class='va'>j</span><span class='op'>]</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://generics.r-lib.org/reference/setops.html'>intersect</a></span><span class='op'>(</span></span>
 <span>      <span class='va'>joints</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>        <span class='fu'><a href='https://dplyr.tidyverse.org/reference/filter.html'>filter</a></span><span class='op'>(</span><span class='va'>a</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>partners</span><span class='op'>[</span><span class='fl'>1</span><span class='op'>]</span> <span class='op'>|</span> <span class='va'>b</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>partners</span><span class='op'>[</span><span class='fl'>1</span><span class='op'>]</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
+<span>        <span class='fu'><a href='https://dplyr.tidyverse.org/reference/filter.html'>filter</a></span><span class='op'>(</span><span class='va'>a</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>partners</span><span class='op'>[</span><span class='fl'>1</span><span class='op'>]</span> <span class='op'>|</span> <span class='va'>b</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>partners</span><span class='op'>[</span><span class='fl'>1</span><span class='op'>]</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>        <span class='fu'><a href='https://rdrr.io/r/base/unlist.html'>unlist</a></span><span class='op'>(</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>        <span class='fu'><a href='https://generics.r-lib.org/reference/setops.html'>setdiff</a></span><span class='op'>(</span><span class='va'>partners</span><span class='op'>[</span><span class='fl'>1</span><span class='op'>]</span><span class='op'>)</span>,</span>
 <span>      <span class='va'>joints</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>        <span class='fu'><a href='https://dplyr.tidyverse.org/reference/filter.html'>filter</a></span><span class='op'>(</span><span class='va'>a</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>partners</span><span class='op'>[</span><span class='fl'>2</span><span class='op'>]</span> <span class='op'>|</span> <span class='va'>b</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>partners</span><span class='op'>[</span><span class='fl'>2</span><span class='op'>]</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
+<span>        <span class='fu'><a href='https://dplyr.tidyverse.org/reference/filter.html'>filter</a></span><span class='op'>(</span><span class='va'>a</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>partners</span><span class='op'>[</span><span class='fl'>2</span><span class='op'>]</span> <span class='op'>|</span> <span class='va'>b</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>partners</span><span class='op'>[</span><span class='fl'>2</span><span class='op'>]</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>        <span class='fu'><a href='https://rdrr.io/r/base/unlist.html'>unlist</a></span><span class='op'>(</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>        <span class='fu'><a href='https://generics.r-lib.org/reference/setops.html'>setdiff</a></span><span class='op'>(</span><span class='va'>partners</span><span class='op'>[</span><span class='fl'>1</span><span class='op'>]</span><span class='op'>)</span></span>
 <span>    <span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
@@ -3994,7 +3996,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='fu'><a href='https://stringr.tidyverse.org/reference/str_split.html'>str_split</a></span><span class='op'>(</span><span class='va'>x</span>, <span class='st'>"\n"</span><span class='op'>)</span><span class='op'>[[</span><span class='fl'>1</span><span class='op'>]</span><span class='op'>]</span><span class='op'>[</span><span class='op'>-</span><span class='fl'>1</span><span class='op'>]</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>    <span class='fu'><a href='https://stringr.tidyverse.org/reference/str_split.html'>str_split</a></span><span class='op'>(</span><span class='st'>""</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>    <span class='fu'><a href='https://rdrr.io/r/base/unlist.html'>unlist</a></span><span class='op'>(</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>    <span class='fu'><a href='https://rdrr.io/r/base/matrix.html'>matrix</a></span><span class='op'>(</span>nrow <span class='op'>=</span> <span class='fl'>10</span>, byrow <span class='op'>=</span> <span class='cn'>TRUE</span><span class='op'>)</span></span>
+<span>    <span class='fu'><a href='https://bit64.r-lib.org/reference/matrix64.html'>matrix</a></span><span class='op'>(</span>nrow <span class='op'>=</span> <span class='fl'>10</span>, byrow <span class='op'>=</span> <span class='cn'>TRUE</span><span class='op'>)</span></span>
 <span><span class='op'>}</span></span>
 <span></span>
 <span><span class='va'>full_tiles</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map</a></span><span class='op'>(</span><span class='va'>tiles</span>, <span class='va'>extract_full_grid</span><span class='op'>)</span></span>
@@ -4054,7 +4056,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>  <span class='fu'><a href='https://stringr.tidyverse.org/reference/str_split.html'>str_split</a></span><span class='op'>(</span><span class='st'>""</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>  <span class='fu'><a href='https://rdrr.io/r/base/unlist.html'>unlist</a></span><span class='op'>(</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'><a href='https://rdrr.io/r/base/matrix.html'>matrix</a></span><span class='op'>(</span>nrow <span class='op'>=</span> <span class='fl'>3</span>, byrow <span class='op'>=</span> <span class='cn'>TRUE</span><span class='op'>)</span></span>
+<span>  <span class='fu'><a href='https://bit64.r-lib.org/reference/matrix64.html'>matrix</a></span><span class='op'>(</span>nrow <span class='op'>=</span> <span class='fl'>3</span>, byrow <span class='op'>=</span> <span class='cn'>TRUE</span><span class='op'>)</span></span>
 <span></span>
 <span></span>
 <span><span class='kw'>for</span> <span class='op'>(</span><span class='va'>turn</span> <span class='kw'>in</span> <span class='fl'>1</span><span class='op'>:</span><span class='fl'>8</span><span class='op'>)</span> <span class='op'>{</span></span>
@@ -4062,7 +4064,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>    <span class='kw'>for</span> <span class='op'>(</span><span class='va'>j</span> <span class='kw'>in</span> <span class='fl'>1</span><span class='op'>:</span><span class='fl'>77</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>      <span class='va'>inlake</span> <span class='op'>&lt;-</span> <span class='va'>lake</span><span class='op'>[</span><span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='va'>i</span>, <span class='va'>i</span> <span class='op'>+</span> <span class='fl'>2</span><span class='op'>)</span>, <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='va'>j</span>, <span class='va'>j</span> <span class='op'>+</span> <span class='fl'>19</span><span class='op'>)</span><span class='op'>]</span><span class='op'>[</span><span class='va'>monster</span> <span class='op'>==</span> <span class='st'>"#"</span><span class='op'>]</span></span>
 <span></span>
-<span>      <span class='kw'>if</span> <span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/all.html'>all</a></span><span class='op'>(</span><span class='va'>inlake</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"#"</span>, <span class='st'>"0"</span><span class='op'>)</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
+<span>      <span class='kw'>if</span> <span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/all.html'>all</a></span><span class='op'>(</span><span class='va'>inlake</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='st'>"#"</span>, <span class='st'>"0"</span><span class='op'>)</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>        <span class='va'>lake</span><span class='op'>[</span><span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='va'>i</span>, <span class='va'>i</span> <span class='op'>+</span> <span class='fl'>2</span><span class='op'>)</span>, <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq</a></span><span class='op'>(</span><span class='va'>j</span>, <span class='va'>j</span> <span class='op'>+</span> <span class='fl'>19</span><span class='op'>)</span><span class='op'>]</span><span class='op'>[</span><span class='va'>monster</span> <span class='op'>==</span> <span class='st'>"#"</span><span class='op'>]</span> <span class='op'>&lt;-</span> <span class='st'>"0"</span></span>
 <span>      <span class='op'>}</span></span>
 <span>    <span class='op'>}</span></span>
@@ -4078,7 +4080,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 2118</code></pre>
-<pre><code>1.719 sec elapsed</code></pre>
+<pre><code>0.488 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-21" class="panel-name panel">
@@ -4108,7 +4110,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='kw'>for</span> <span class='op'>(</span><span class='va'>i</span> <span class='kw'>in</span> <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq_along</a></span><span class='op'>(</span><span class='va'>all_allergies</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>    <span class='va'>x</span> <span class='op'>&lt;-</span> <span class='va'>all_allergies</span><span class='op'>[</span><span class='va'>i</span><span class='op'>]</span></span>
 <span></span>
-<span>    <span class='va'>x_foods</span> <span class='op'>&lt;-</span> <span class='va'>ingredient</span><span class='op'>[</span><span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_lgl</a></span><span class='op'>(</span><span class='va'>allergies</span>, <span class='op'>~</span><span class='fu'><a href='https://rdrr.io/r/base/any.html'>any</a></span><span class='op'>(</span><span class='va'>.x</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>x</span><span class='op'>)</span><span class='op'>)</span><span class='op'>]</span></span>
+<span>    <span class='va'>x_foods</span> <span class='op'>&lt;-</span> <span class='va'>ingredient</span><span class='op'>[</span><span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_lgl</a></span><span class='op'>(</span><span class='va'>allergies</span>, <span class='op'>~</span><span class='fu'><a href='https://rdrr.io/r/base/any.html'>any</a></span><span class='op'>(</span><span class='va'>.x</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>x</span><span class='op'>)</span><span class='op'>)</span><span class='op'>]</span></span>
 <span></span>
 <span>    <span class='va'>candidates</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://purrr.tidyverse.org/reference/reduce.html'>reduce</a></span><span class='op'>(</span><span class='va'>x_foods</span>, <span class='va'>intersect</span><span class='op'>)</span></span>
 <span>    <span class='kw'>if</span> <span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/length.html'>length</a></span><span class='op'>(</span><span class='va'>candidates</span><span class='op'>)</span> <span class='op'>!=</span> <span class='fl'>1</span><span class='op'>)</span> <span class='kw'>next</span></span>
@@ -4127,7 +4129,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 2724</code></pre>
-<pre><code>0.04 sec elapsed</code></pre>
+<pre><code>0.018 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-20">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -4154,7 +4156,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='kw'>for</span> <span class='op'>(</span><span class='va'>i</span> <span class='kw'>in</span> <span class='fu'><a href='https://rdrr.io/r/base/seq.html'>seq_along</a></span><span class='op'>(</span><span class='va'>all_allergies</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>    <span class='va'>x</span> <span class='op'>&lt;-</span> <span class='va'>all_allergies</span><span class='op'>[</span><span class='va'>i</span><span class='op'>]</span></span>
 <span></span>
-<span>    <span class='va'>x_foods</span> <span class='op'>&lt;-</span> <span class='va'>ingredient</span><span class='op'>[</span><span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_lgl</a></span><span class='op'>(</span><span class='va'>allergies</span>, <span class='op'>~</span><span class='fu'><a href='https://rdrr.io/r/base/any.html'>any</a></span><span class='op'>(</span><span class='va'>.x</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>x</span><span class='op'>)</span><span class='op'>)</span><span class='op'>]</span></span>
+<span>    <span class='va'>x_foods</span> <span class='op'>&lt;-</span> <span class='va'>ingredient</span><span class='op'>[</span><span class='fu'><a href='https://purrr.tidyverse.org/reference/map.html'>map_lgl</a></span><span class='op'>(</span><span class='va'>allergies</span>, <span class='op'>~</span><span class='fu'><a href='https://rdrr.io/r/base/any.html'>any</a></span><span class='op'>(</span><span class='va'>.x</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>x</span><span class='op'>)</span><span class='op'>)</span><span class='op'>]</span></span>
 <span></span>
 <span>    <span class='va'>candidates</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://purrr.tidyverse.org/reference/reduce.html'>reduce</a></span><span class='op'>(</span><span class='va'>x_foods</span>, <span class='va'>intersect</span><span class='op'>)</span></span>
 <span>    <span class='kw'>if</span> <span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/length.html'>length</a></span><span class='op'>(</span><span class='va'>candidates</span><span class='op'>)</span> <span class='op'>!=</span> <span class='fl'>1</span><span class='op'>)</span> <span class='kw'>next</span></span>
@@ -4168,12 +4170,12 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='va'>res</span> <span class='op'>&lt;-</span> <span class='va'>new_res</span></span>
 <span><span class='op'>}</span></span>
 <span></span>
-<span><span class='fu'><a href='https://rdrr.io/r/base/paste.html'>paste</a></span><span class='op'>(</span><span class='va'>all_ingredient</span><span class='op'>[</span><span class='fu'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>order</a></span><span class='op'>(</span><span class='va'>all_allergies</span><span class='op'>)</span><span class='op'>]</span>, collapse <span class='op'>=</span> <span class='st'>","</span><span class='op'>)</span></span></code></pre>
+<span><span class='fu'><a href='https://rdrr.io/r/base/paste.html'>paste</a></span><span class='op'>(</span><span class='va'>all_ingredient</span><span class='op'>[</span><span class='fu'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>order</a></span><span class='op'>(</span><span class='va'>all_allergies</span><span class='op'>)</span><span class='op'>]</span>, collapse <span class='op'>=</span> <span class='st'>","</span><span class='op'>)</span></span></code></pre>
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] &quot;xlxknk,cskbmx,cjdmk,bmhn,jrmr,tzxcmr,fmgxh,fxzh&quot;</code></pre>
-<pre><code>0.028 sec elapsed</code></pre>
+<pre><code>0.016 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-22" class="panel-name panel">
@@ -4205,7 +4207,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 32472</code></pre>
-<pre><code>0.011 sec elapsed</code></pre>
+<pre><code>0.005 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-21">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -4277,7 +4279,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 36463</code></pre>
-<pre><code>17.005 sec elapsed</code></pre>
+<pre><code>7.339 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-23" class="panel-name panel">
@@ -4316,7 +4318,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>    <span class='va'>dest</span> <span class='op'>&lt;-</span> <span class='va'>input_len</span></span>
 <span>  <span class='op'>}</span></span>
 <span></span>
-<span>  <span class='kw'>while</span> <span class='op'>(</span><span class='va'>dest</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='va'>pick1</span>, <span class='va'>pick2</span>, <span class='va'>pick3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
+<span>  <span class='kw'>while</span> <span class='op'>(</span><span class='va'>dest</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='va'>pick1</span>, <span class='va'>pick2</span>, <span class='va'>pick3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>    <span class='va'>dest</span> <span class='op'>&lt;-</span> <span class='va'>dest</span> <span class='op'>-</span> <span class='fl'>1</span></span>
 <span>  <span class='op'>}</span></span>
 <span></span>
@@ -4324,7 +4326,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>    <span class='va'>dest</span> <span class='op'>&lt;-</span> <span class='va'>input_len</span></span>
 <span>  <span class='op'>}</span></span>
 <span></span>
-<span>  <span class='kw'>while</span> <span class='op'>(</span><span class='va'>dest</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='va'>pick1</span>, <span class='va'>pick2</span>, <span class='va'>pick3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
+<span>  <span class='kw'>while</span> <span class='op'>(</span><span class='va'>dest</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='va'>pick1</span>, <span class='va'>pick2</span>, <span class='va'>pick3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>    <span class='va'>dest</span> <span class='op'>&lt;-</span> <span class='va'>dest</span> <span class='op'>-</span> <span class='fl'>1</span></span>
 <span>  <span class='op'>}</span></span>
 <span></span>
@@ -4348,7 +4350,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] &quot;97245386&quot;</code></pre>
-<pre><code>0.029 sec elapsed</code></pre>
+<pre><code>0.007 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-22">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -4378,7 +4380,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>    <span class='va'>dest</span> <span class='op'>&lt;-</span> <span class='va'>input_len</span></span>
 <span>  <span class='op'>}</span></span>
 <span></span>
-<span>  <span class='kw'>while</span> <span class='op'>(</span><span class='va'>dest</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='va'>pick1</span>, <span class='va'>pick2</span>, <span class='va'>pick3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
+<span>  <span class='kw'>while</span> <span class='op'>(</span><span class='va'>dest</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='va'>pick1</span>, <span class='va'>pick2</span>, <span class='va'>pick3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>    <span class='va'>dest</span> <span class='op'>&lt;-</span> <span class='va'>dest</span> <span class='op'>-</span> <span class='fl'>1</span></span>
 <span>  <span class='op'>}</span></span>
 <span></span>
@@ -4386,7 +4388,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>    <span class='va'>dest</span> <span class='op'>&lt;-</span> <span class='va'>input_len</span></span>
 <span>  <span class='op'>}</span></span>
 <span></span>
-<span>  <span class='kw'>while</span> <span class='op'>(</span><span class='va'>dest</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='va'>pick1</span>, <span class='va'>pick2</span>, <span class='va'>pick3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
+<span>  <span class='kw'>while</span> <span class='op'>(</span><span class='va'>dest</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='fu'><a href='https://rdrr.io/r/base/c.html'>c</a></span><span class='op'>(</span><span class='va'>pick1</span>, <span class='va'>pick2</span>, <span class='va'>pick3</span><span class='op'>)</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>    <span class='va'>dest</span> <span class='op'>&lt;-</span> <span class='va'>dest</span> <span class='op'>-</span> <span class='fl'>1</span></span>
 <span>  <span class='op'>}</span></span>
 <span></span>
@@ -4403,9 +4405,9 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
-<pre><code>25.478 sec elapsed</code></pre>
+<pre><code>9.225 sec elapsed</code></pre>
 <pre><code>[1] 43717931544</code></pre>
-<pre><code>25.49 sec elapsed</code></pre>
+<pre><code>9.231 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-24" class="panel-name panel">
@@ -4433,13 +4435,13 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='fu'><a href='https://purrr.tidyverse.org/reference/reduce.html'>reduce</a></span><span class='op'>(</span><span class='va'>c</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='va'>flips</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
-<span>  <span class='fu'><a href='https://rdrr.io/r/base/table.html'>table</a></span><span class='op'>(</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
+<span>  <span class='fu'><a href='https://bit64.r-lib.org/reference/table.html'>table</a></span><span class='op'>(</span><span class='op'>)</span> <span class='op'><a href='https://magrittr.tidyverse.org/reference/pipe.html'>%&gt;%</a></span></span>
 <span>  <span class='op'>{</span><span class='fu'><a href='https://rdrr.io/r/base/sum.html'>sum</a></span><span class='op'>(</span><span class='va'>.</span> <span class='op'><a href='https://rdrr.io/r/base/Arithmetic.html'>%%</a></span> <span class='fl'>2</span> <span class='op'>==</span> <span class='fl'>1</span><span class='op'>)</span><span class='op'>}</span></span></code></pre>
 </div>
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 386</code></pre>
-<pre><code>0.013 sec elapsed</code></pre>
+<pre><code>0.003 sec elapsed</code></pre>
 </div>
 <h2 id="part-2-23">Part 2</h2>
 <div class="layout-chunk" data-layout="l-body">
@@ -4464,9 +4466,9 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <span>  <span class='fu'><a href='https://purrr.tidyverse.org/reference/reduce.html'>reduce</a></span><span class='op'>(</span><span class='va'>c</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='va'>n_neighbors</span> <span class='op'>&lt;-</span> <span class='kw'>function</span><span class='op'>(</span><span class='va'>x</span>, <span class='va'>y</span>, <span class='va'>moves</span><span class='op'>)</span> <span class='op'>{</span></span>
-<span>  <span class='fu'><a href='https://rdrr.io/r/base/colSums.html'>rowSums</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/matrix.html'>matrix</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/outer.html'>outer</a></span><span class='op'>(</span><span class='va'>x</span>, <span class='va'>moves</span>, <span class='va'>`+`</span><span class='op'>)</span> <span class='op'><a href='https://rdrr.io/pkg/bit64/man/bit64S3.html'>%in%</a></span> <span class='va'>y</span>, ncol <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/length.html'>length</a></span><span class='op'>(</span><span class='va'>moves</span><span class='op'>)</span><span class='op'>)</span><span class='op'>)</span></span>
+<span>  <span class='fu'><a href='https://bit64.r-lib.org/reference/matrix64.html'>rowSums</a></span><span class='op'>(</span><span class='fu'><a href='https://bit64.r-lib.org/reference/matrix64.html'>matrix</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/outer.html'>outer</a></span><span class='op'>(</span><span class='va'>x</span>, <span class='va'>moves</span>, <span class='va'>`+`</span><span class='op'>)</span> <span class='op'><a href='https://bit64.r-lib.org/reference/bit64S3.html'>%in%</a></span> <span class='va'>y</span>, ncol <span class='op'>=</span> <span class='fu'><a href='https://rdrr.io/r/base/length.html'>length</a></span><span class='op'>(</span><span class='va'>moves</span><span class='op'>)</span><span class='op'>)</span><span class='op'>)</span></span>
 <span><span class='op'>}</span></span>
-<span><span class='va'>black</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/complex.html'>as.complex</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/names.html'>names</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/table.html'>table</a></span><span class='op'>(</span><span class='va'>flips</span><span class='op'>)</span><span class='op'>[</span><span class='fu'><a href='https://rdrr.io/r/base/table.html'>table</a></span><span class='op'>(</span><span class='va'>flips</span><span class='op'>)</span> <span class='op'><a href='https://rdrr.io/r/base/Arithmetic.html'>%%</a></span> <span class='fl'>2</span> <span class='op'>==</span> <span class='fl'>1</span><span class='op'>]</span><span class='op'>)</span><span class='op'>)</span></span>
+<span><span class='va'>black</span> <span class='op'>&lt;-</span> <span class='fu'><a href='https://rdrr.io/r/base/complex.html'>as.complex</a></span><span class='op'>(</span><span class='fu'><a href='https://rdrr.io/r/base/names.html'>names</a></span><span class='op'>(</span><span class='fu'><a href='https://bit64.r-lib.org/reference/table.html'>table</a></span><span class='op'>(</span><span class='va'>flips</span><span class='op'>)</span><span class='op'>[</span><span class='fu'><a href='https://bit64.r-lib.org/reference/table.html'>table</a></span><span class='op'>(</span><span class='va'>flips</span><span class='op'>)</span> <span class='op'><a href='https://rdrr.io/r/base/Arithmetic.html'>%%</a></span> <span class='fl'>2</span> <span class='op'>==</span> <span class='fl'>1</span><span class='op'>]</span><span class='op'>)</span><span class='op'>)</span></span>
 <span></span>
 <span><span class='kw'>for</span> <span class='op'>(</span><span class='va'>i</span> <span class='kw'>in</span> <span class='fl'>1</span><span class='op'>:</span><span class='fl'>100</span><span class='op'>)</span> <span class='op'>{</span></span>
 <span>  <span class='va'>stay_black</span> <span class='op'>&lt;-</span> <span class='fu'>n_neighbors</span><span class='op'>(</span><span class='va'>black</span>, <span class='va'>black</span>, <span class='va'>moves</span><span class='op'>)</span> <span class='op'>==</span> <span class='fl'>1</span></span>
@@ -4487,7 +4489,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 4214</code></pre>
-<pre><code>1.635 sec elapsed</code></pre>
+<pre><code>0.518 sec elapsed</code></pre>
 </div>
 </section>
 <section id="day-25" class="panel-name panel">
@@ -4532,7 +4534,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <pre><code>[1] 5025281</code></pre>
-<pre><code>8.838 sec elapsed</code></pre>
+<pre><code>4.473 sec elapsed</code></pre>
 </div>
 </section>
 </div>

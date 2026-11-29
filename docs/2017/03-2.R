@@ -14,9 +14,8 @@ values <- list()
 
 values[paste0(loc, collapse = "_")] <- 1
 
-ring <- 1
+value <- 1
 
-# repeat
 ring <- 0
 repeat {
   if (value > input) break

@@ -10,3 +10,5 @@ dplyr
 stringr
 forcats
 lubridate
+magrittr
+tidytext

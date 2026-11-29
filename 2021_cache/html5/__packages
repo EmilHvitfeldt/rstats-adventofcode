@@ -1,4 +1,3 @@
-base
 knitr
 tictoc
 tidyverse
@@ -10,3 +9,6 @@ purrr
 dplyr
 stringr
 forcats
+magrittr
+lubridate
+tidytext
