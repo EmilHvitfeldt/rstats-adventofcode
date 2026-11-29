@@ -3,7 +3,6 @@ library(tictoc)
 # Scripts that are shown but not run when rendering (too slow for now).
 # Everything that took more than 10 seconds in aoc-timings.csv.
 aoc_skip <- c(
-  "2015/09-2.R",
   "2015/13-1.R",
   "2015/13-2.R",
   "2015/20-1.R",
