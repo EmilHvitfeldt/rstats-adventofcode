@@ -1,0 +1,105 @@
+/*-- scss:defaults --*/
+
+@import url(https://fonts.googleapis.com/css?family=Source+Code+Pro:400,700);
+
+$font-family-sans-serif: "Source Code Pro", monospace;
+$font-family-monospace: "Source Code Pro", monospace;
+$body-bg: #0f0f23;
+$body-color: #cccccc;
+$link-color: #00cc00;
+$link-hover-color: #00cc00;
+$headings-color: #cccccc;
+$navbar-bg: #0f0f23;
+$navbar-fg: rgba(255, 255, 255, 0.8);
+$navbar-hl: #00cc00;
+$code-color: #cccccc;
+$code-block-bg: #252c34;
+
+/*-- scss:rules --*/
+
+body {
+  background: #0f0f23;
+  color: #cccccc;
+  font-family: "Source Code Pro", monospace;
+}
+
+h1.title {
+  color: #eeeeee;
+}
+
+.navbar a,
+.navbar .navbar-brand {
+  color: #00cc00 !important;
+  text-shadow: 0 0 2px #00cc00, 0 0 5px #00cc00;
+}
+
+div.sourceCode {
+  background-color: #252c34;
+}
+
+div.sourceCode pre {
+  padding: 10px;
+}
+
+code {
+  color: #cccccc;
+}
+
+/* Day tabs: all 25 days wrap in a grid */
+.panel-tabset > .nav-tabs {
+  flex-wrap: wrap;
+  border-bottom-color: #333340;
+}
+
+.panel-tabset > .nav-tabs .nav-item {
+  flex: 1 0 8%;
+  text-align: center;
+}
+
+.panel-tabset > .nav-tabs .nav-link {
+  color: #cccccc;
+  background: transparent;
+  border: none;
+}
+
+.panel-tabset > .nav-tabs .nav-link:hover,
+.panel-tabset > .nav-tabs .nav-link.active {
+  color: #00cc00 !important;
+  background: transparent;
+}
+
+/* Completion table on the home page */
+table thead {
+  color: #cccccc;
+}
+
+table tbody {
+  color: #ffff66;
+}
+
+/* Syntax highlighting */
+code span.al { color: #EBB626; }
+code span.an { color: #39B81F; }
+code span.bn { color: #EBB626; }
+code span.cf { color: #39B81F; }
+code span.ch { color: #EBB626; }
+code span.cn { color: #D63131; }
+code span.co { color: #39B81F; }
+code span.cv { color: #39B81F; font-style: italic; }
+code span.do { color: #39B81F; font-style: italic; }
+code span.dt { color: #EBB626; }
+code span.dv { color: #EBB626; }
+code span.er { color: #EBB626; }
+code span.fl { color: #EBB626; }
+code span.fu { color: #cccccc; }
+code span.in { color: #39B81F; }
+code span.kw { color: #39B81F; }
+code span.op { color: #39B81F; }
+code span.ot { color: #39B81F; }
+code span.pp { color: #EBB626; }
+code span.sc { color: #39B81F; }
+code span.ss { color: #EBB626; }
+code span.st { color: #EBB626; }
+code span.va { color: #cccccc; }
+code span.vs { color: #EBB626; }
+code span.wa { color: #39B81F; font-style: italic; }

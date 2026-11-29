@@ -1,0 +1,67 @@
+library(tictoc)
+
+# Scripts that are shown but not run when rendering (too slow for now).
+# Everything that took more than 10 seconds in aoc-timings.csv.
+aoc_skip <- c(
+  "2015/09-2.R",
+  "2015/13-1.R",
+  "2015/13-2.R",
+  "2015/20-1.R",
+  "2015/20-2.R",
+  "2016/05-1.R",
+  "2016/05-2.R",
+  "2016/12-2.R",
+  "2016/14-1.R",
+  "2016/14-2.R",
+  "2016/16-2.R",
+  "2016/18-2.R",
+  "2016/21-2.R",
+  "2018/01-2.R",
+  "2018/05-2.R"
+)
+
+# Emit one day's tab: Part 1 / Part 2 showing the source of YYYY/DD-P.R
+# followed by its run time. Called from its own chunk (`output: asis`) inside
+# a `::: {.panel-tabset}` div in YYYY.qmd, so each day runs as a separate chunk.
+aoc_year <- function(year, day) {
+  cat(aoc_day(year, day), sep = "\n")
+}
+
+aoc_script <- function(year, day, part) {
+  sprintf("%s/%02d-%d.R", year, day, part)
+}
+
+# Day tabs are yellow when only one part is done and red when none are.
+aoc_tab_css <- function(year, days) {
+  done <- function(part) file.exists(aoc_script(year, days, part))
+  status <- ifelse(done(1) & done(2), "", ifelse(done(1) | done(2), "#EBB626", "#D63131"))
+  idx <- which(status != "")
+  rules <- sprintf(
+    ".panel-tabset > .nav-tabs .nav-item:nth-child(%d) .nav-link:not(.active) {color: %s !important;}",
+    idx, status[idx]
+  )
+  paste0("<style>\n", paste(rules, collapse = "\n"), "\n</style>")
+}
+
+aoc_day <- function(year, day) {
+  parts <- lapply(1:2, function(part) {
+    file <- aoc_script(year, day, part)
+    if (!file.exists(file)) {
+      return(NULL)
+    }
+    source_block <- c(sprintf("### Part %d", part), "", "```r", readLines(file), "```", "")
+    run_chunk <- knitr::knit_child(
+      text = c(
+        "```{r}",
+        "#| echo: false",
+        sprintf("#| eval: %s", tolower(!file %in% aoc_skip)),
+        sprintf('tic(); tmp <- eval(parse(text = readLines("%s"))); toc(); if (inherits(tmp, "ggplot")) print(tmp)', file),
+        "```",
+        ""
+      ),
+      quiet = TRUE
+    )
+    c(source_block, run_chunk, "")
+  })
+  c(sprintf("## Day %d", day), "", unlist(parts), "")
+}
