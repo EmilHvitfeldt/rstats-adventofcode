@@ -13,9 +13,9 @@ for (row in seq(2, nrow(room))) {
 
     if (
       identical(c(T, T, F), parent) ||
-      identical(c(F, T, T), parent) ||
-      identical(c(T, F, F), parent) ||
-      identical(c(F, F, T), parent)
+        identical(c(F, T, T), parent) ||
+        identical(c(T, F, F), parent) ||
+        identical(c(F, F, T), parent)
     ) {
       room[row, col] <- TRUE
     }

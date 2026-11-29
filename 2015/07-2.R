@@ -8,7 +8,7 @@ int_2_16 <- function(x) {
 }
 
 int_2_16_rev <- function(x) {
-  sum(2 ^ (0:15) * x)
+  sum(2^(0:15) * x)
 }
 
 `%AND%` <- function(x, y) {
@@ -38,7 +38,7 @@ eval_fun <- function(x) {
 
 instructions <- strsplit(input, " -> ")
 
-lhs <- purrr::map_chr(instructions, ~.x[1]) %>%
+lhs <- purrr::map_chr(instructions, ~ .x[1]) %>%
   str_replace_all(
     c(
       "OR" = "%OR%",
@@ -55,14 +55,16 @@ lhs[which(str_detect(lhs, "^\\( [0-9]* \\)$"))] <- str_extract(
   "[0-9]+"
 )
 
-rhs <- purrr::map_chr(instructions, ~.x[2])
+rhs <- purrr::map_chr(instructions, ~ .x[2])
 
 lhs[rhs == "b"] <- "956"
 
 repeat {
   numbers_ind <- which(str_detect(lhs, "^[0-9]*$"))
 
-  if (length(numbers_ind) == length(lhs)) break
+  if (length(numbers_ind) == length(lhs)) {
+    break
+  }
 
   replacement <- str_extract(lhs[numbers_ind], "[0-9]+")
   names(replacement) <- paste0(" ", rhs[numbers_ind], " ")

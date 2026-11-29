@@ -11,7 +11,9 @@ guard_id <- str_extract(inst, "\\d+")
 shift <- cumsum(!is.na(guard_id))
 
 for (i in seq_along(guard_id)) {
-  if (i == 1) next
+  if (i == 1) {
+    next
+  }
 
   if (is.na(guard_id[i])) {
     guard_id[i] <- guard_id[i - 1]
@@ -28,7 +30,8 @@ sleep_sched <- tibble(shift, guard_id, inst, times) %>%
   group_by(guard_id, shift) %>%
   reframe(
     minute = 0:59,
-    slept = sleep_calc(times))
+    slept = sleep_calc(times)
+  )
 
 sleep_sched %>%
   filter(slept == 1) %>%

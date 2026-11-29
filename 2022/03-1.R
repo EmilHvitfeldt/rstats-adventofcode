@@ -8,7 +8,8 @@ score <- c(letters, LETTERS)
 common_split <- function(x) {
   half <- length(x) / 2
   intersect(
-    head(x, half), tail(x, half)
+    head(x, half),
+    tail(x, half)
   )
 }
 

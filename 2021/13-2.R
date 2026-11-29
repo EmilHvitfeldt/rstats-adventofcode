@@ -15,8 +15,8 @@ points <- input[seq_len(mid - 1)] %>%
 
 mat <- matrix(
   FALSE,
-  nrow = points %>% map_int(~.x[2]) %>% max(),
-  ncol = points %>% map_int(~.x[1]) %>% max()
+  nrow = points %>% map_int(~ .x[2]) %>% max(),
+  ncol = points %>% map_int(~ .x[1]) %>% max()
 )
 
 for (point in points) {

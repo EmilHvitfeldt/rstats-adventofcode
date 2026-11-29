@@ -17,7 +17,7 @@ score <- function(x) {
     return(0)
   }
 
-  2 ^ (x - 1)
+  2^(x - 1)
 }
 
 purrr::map2_int(winning, numbers, ~ score(sum(.x %in% .y))) |>

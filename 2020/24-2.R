@@ -13,7 +13,7 @@ moves <- c(
 )
 flips <- input %>%
   str_extract_all("[ns]?[ew]") %>%
-  map(~moves[.x]) %>%
+  map(~ moves[.x]) %>%
   map(sum) %>%
   reduce(c)
 
@@ -25,7 +25,7 @@ black <- as.complex(names(table(flips)[table(flips) %% 2 == 1]))
 for (i in 1:100) {
   stay_black <- n_neighbors(black, black, moves) == 1
 
-  white_candidates <- map(black, ~.x + moves) %>%
+  white_candidates <- map(black, ~ .x + moves) %>%
     unlist() %>%
     unique()
 

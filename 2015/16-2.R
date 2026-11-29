@@ -18,9 +18,8 @@ values <- sues %>%
   unlist() %>%
   as.numeric()
 
-tibble(sue = rep(seq_len(length(input)), each = 3),
-       things, values) %>%
-  pivot_wider(names_from = things,values_from = values) %>%
+tibble(sue = rep(seq_len(length(input)), each = 3), things, values) %>%
+  pivot_wider(names_from = things, values_from = values) %>%
   filter(
     children == 3 | is.na(children),
     cats > 7 | is.na(cats),

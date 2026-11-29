@@ -39,7 +39,9 @@ run <- function(input, part2 = FALSE) {
 
 for (i in seq_along(input)) {
   input0 <- input
-  if (str_detect(input0[i], "acc")) next
+  if (str_detect(input0[i], "acc")) {
+    next
+  }
 
   if (str_detect(input0[i], "nop")) {
     input0[i] <- str_replace(input0[i], "nop", "jmp")
@@ -48,6 +50,6 @@ for (i in seq_along(input)) {
   }
 
   res <- run(input0, part2 = TRUE)
-  if(!is.na(res)) break
+  if (!is.na(res)) break
 }
 res

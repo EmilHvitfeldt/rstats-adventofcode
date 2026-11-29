@@ -14,6 +14,5 @@ repeat {
   register[divs] <- register[divs] + 1
 
   if (sum((register[divs] <= 50) * divs) * 11 >= input) break
-
 }
 i

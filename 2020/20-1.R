@@ -25,9 +25,9 @@ tile_sides <- map_dfr(tiles, tile_info)
 options(scipen = 999)
 joints <- inner_join(tile_sides, tile_sides, by = "side") %>%
   filter(id.x != id.y) %>%
-  transmute(pair = map2_chr(id.x, id.y, ~
-                              paste(sort(c(.x, .y)), collapse = " ")
-  )) %>%
+  transmute(
+    pair = map2_chr(id.x, id.y, ~ paste(sort(c(.x, .y)), collapse = " "))
+  ) %>%
   distinct() %>%
   separate(pair, c("a", "b"), " ")
 

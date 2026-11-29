@@ -6,10 +6,11 @@ loc <- str_subset(input, "->")[1] |>
   str_extract("[a-z]+")
 
 repeat {
-
   next_id <- str_detect(input, paste0(".+", loc))
 
-  if (all(!next_id)) break
+  if (all(!next_id)) {
+    break
+  }
 
   loc <- str_extract(input[next_id], "^[a-z]+")
 }
@@ -33,18 +34,18 @@ get_weight <- function(x) {
 bot <- loc
 
 error <- function(x) max(x) - min(x)
-wrong_amount  <- error(purrr::map_int(get_children(bot, input), get_weight))
+wrong_amount <- error(purrr::map_int(get_children(bot, input), get_weight))
 
 repeat {
+  children <- get_children(bot, input)
 
-children <- get_children(bot, input)
+  weights <- purrr::map_int(children, get_weight)
 
-weights <- purrr::map_int(children, get_weight)
+  if (length(table(weights)) == 1) {
+    break
+  }
 
-if (length(table(weights)) == 1) break
-
-bot <- children[names(table(weights)[table(weights) == 1]) == weights]
-
+  bot <- children[names(table(weights)[table(weights) == 1]) == weights]
 }
 
 wrong_weight <- str_subset(input, paste(children, collapse = ", ")) |>

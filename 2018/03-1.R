@@ -2,7 +2,10 @@ library(stringr)
 
 input <- readLines("2018/03-input")
 
-data <- str_match(input, "(?<id>[0-9]+) @ (?<left>[0-9]+),(?<top>[0-9]+): (?<width>[0-9]+)x(?<height>[0-9]+)")[,-1]
+data <- str_match(
+  input,
+  "(?<id>[0-9]+) @ (?<left>[0-9]+),(?<top>[0-9]+): (?<width>[0-9]+)x(?<height>[0-9]+)"
+)[, -1]
 data <- apply(data, 2, as.numeric)
 
 grid <- matrix(0, 1000, 1000)

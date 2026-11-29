@@ -10,7 +10,9 @@ step <- 1
 
 for (i in seq_along(ids)) {
   repeat {
-    if ((timestamp + offset[i]) %% ids[i] == 0) break
+    if ((timestamp + offset[i]) %% ids[i] == 0) {
+      break
+    }
     timestamp <- timestamp + step
   }
 

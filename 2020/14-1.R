@@ -25,4 +25,4 @@ for (line in input) {
 }
 
 options(scipen = 999)
-sum(map_dbl(mem, ~ sum(as.numeric(.x) * (2 ^ seq(35, 0)))))
+sum(map_dbl(mem, ~ sum(as.numeric(.x) * (2^seq(35, 0)))))

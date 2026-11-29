@@ -4,7 +4,9 @@ input <- readLines("2021/03-input") |>
 
 common_finder <- function(x, fun, even) {
   tab <- table(x)
-  if (length(tab) == 2 & tab[1] == tab[2]) return(even)
+  if (length(tab) == 2 & tab[1] == tab[2]) {
+    return(even)
+  }
   names(which(fun(tab) == tab))
 }
 

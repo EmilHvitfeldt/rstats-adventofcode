@@ -9,7 +9,11 @@ decoy_value <- function(x) {
 
   sector_id <- as.numeric(stringr::str_extract(x, "[0-9]+"))
 
-  is_real <- paste(names(sort(table(name), decreasing = TRUE)[1:5]), collapse = "") == checksum
+  is_real <- paste(
+    names(sort(table(name), decreasing = TRUE)[1:5]),
+    collapse = ""
+  ) ==
+    checksum
 
   sector_id * is_real
 }

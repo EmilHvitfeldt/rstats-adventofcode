@@ -11,9 +11,13 @@ repeat {
   hash <- md5(paste0(input, i), serialize = FALSE)
   if (stringr::str_sub(hash, 1, 5) == "00000") {
     location <- stringr::str_sub(hash, 6, 6)
-    if (!(location %in% as.character(0:7))) next
+    if (!(location %in% as.character(0:7))) {
+      next
+    }
     value <- stringr::str_sub(hash, 7, 7)
-    if (!is.null(password[[location]])) next
+    if (!is.null(password[[location]])) {
+      next
+    }
     password[[location]] <- value
 
     cat("found new one at ", i, "\n")

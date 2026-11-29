@@ -5,9 +5,11 @@ pairs <- tokenizers::tokenize_character_shingles(input, n = 2)
 x <- pairs[[1]]
 
 con1_fun <- function(x) {
-  pairs <- names(which(table(x)>1))
+  pairs <- names(which(table(x) > 1))
 
-  if (length(pairs) == 0) return(FALSE)
+  if (length(pairs) == 0) {
+    return(FALSE)
+  }
 
   for (i in seq_along(pairs)) {
     if (any(diff(which(pairs[i] == x)) > 1)) return(TRUE)

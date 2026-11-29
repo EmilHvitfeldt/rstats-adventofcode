@@ -2,7 +2,7 @@ input <- readLines("2020/22-input")
 
 bp <- which(input == "")
 
-player1 <- as.numeric(input[seq(2, bp-1)])
+player1 <- as.numeric(input[seq(2, bp - 1)])
 player2 <- as.numeric(input[seq(bp + 2, length(input))])
 
 repeat {

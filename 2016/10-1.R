@@ -31,7 +31,9 @@ for (i in seq_along(input)) {
 
 repeat {
   selection <- info$bot[lengths(info$bot) == 2]
-  if (length(selection) == 0) break
+  if (length(selection) == 0) {
+    break
+  }
   if (length(selection) > 1) {
     selection <- selection[1]
   }
@@ -41,10 +43,16 @@ repeat {
   }
 
   info[[inst[[name]]$low$des]][[inst[[name]]$low$value]] <-
-    c(info[[inst[[name]]$low$des]][[inst[[name]]$low$value]], min(selection[[1]]))
+    c(
+      info[[inst[[name]]$low$des]][[inst[[name]]$low$value]],
+      min(selection[[1]])
+    )
 
   info[[inst[[name]]$high$des]][[inst[[name]]$high$value]] <-
-    c(info[[inst[[name]]$high$des]][[inst[[name]]$high$value]], max(selection[[1]]))
+    c(
+      info[[inst[[name]]$high$des]][[inst[[name]]$high$value]],
+      max(selection[[1]])
+    )
 
   info$bot[[name]] <- NULL
 }

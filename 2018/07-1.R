@@ -7,7 +7,7 @@ to <- str_sub(input, 37, 37)
 
 letters <- c(from, to) |> unique() |> sort()
 
-graph <- purrr::map(letters, ~character(0)) |>
+graph <- purrr::map(letters, ~ character(0)) |>
   setNames(letters)
 
 for (i in seq_along(from)) {
@@ -23,7 +23,9 @@ repeat {
 
   graph <- graph[names(graph) != selection]
 
-  if (length(graph) == 0) break
+  if (length(graph) == 0) {
+    break
+  }
 
   graph <- purrr::map(graph, setdiff, selection)
 }

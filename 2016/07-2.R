@@ -14,8 +14,8 @@ get_anagram <- function(x, is_rev = FALSE) {
   first <- x %in% letters
   second <- dplyr::lead(x, 1) %in% letters
 
-  res <- map(which(inds & mids & first & second), ~x[.x + 0:1])
-  if(is_rev) {
+  res <- map(which(inds & mids & first & second), ~ x[.x + 0:1])
+  if (is_rev) {
     res <- map(res, rev)
   }
 

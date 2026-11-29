@@ -4,7 +4,9 @@ i <- 1
 
 repeat {
   sums <- colSums(combn(input[seq(i, i + 24)], 2))
-  if(!any(input[i + 25] == sums)) break
+  if (!any(input[i + 25] == sums)) {
+    break
+  }
   i <- i + 1
 }
 
@@ -16,7 +18,9 @@ step <- 1
 repeat {
   res <- sum(input[seq(i, i + step)])
 
-  if (res == target) break
+  if (res == target) {
+    break
+  }
 
   if (res > target) {
     i <- i + 1

@@ -31,7 +31,6 @@ repeat {
     reg[values[2]] <- reg[values[2]] - 1
     index <- index + 1
   } else if (command == "jnz") {
-
     check_val <- get_value(values, reg)
     if (check_val != 0) {
       index <- index + as.integer(values[3])
@@ -39,7 +38,9 @@ repeat {
       index <- index + 1
     }
   }
-  if (index > input_len) break
+  if (index > input_len) {
+    break
+  }
   reg
 }
 

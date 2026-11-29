@@ -20,17 +20,21 @@ repeat {
   for (i in seq_along(all_allergies)) {
     x <- all_allergies[i]
 
-    x_foods <- ingredient[map_lgl(allergies, ~any(.x %in% x))]
+    x_foods <- ingredient[map_lgl(allergies, ~ any(.x %in% x))]
 
     candidates <- reduce(x_foods, intersect)
-    if (length(candidates) != 1) next
+    if (length(candidates) != 1) {
+      next
+    }
     all_ingredient[i] <- candidates
     ingredient <- map(ingredient, setdiff, all_ingredient)
   }
 
   new_res <- length(unlist(ingredient))
 
-  if (res == new_res) break
+  if (res == new_res) {
+    break
+  }
   res <- new_res
 }
 

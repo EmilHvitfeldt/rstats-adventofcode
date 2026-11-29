@@ -18,7 +18,7 @@ repeat {
   }
 
   a <- purrr::map_lgl(
-    split(a, rep(seq_len(length(a)/2), each = 2)),
+    split(a, rep(seq_len(length(a) / 2), each = 2)),
     ~ .x[1] == .x[2]
   )
 }

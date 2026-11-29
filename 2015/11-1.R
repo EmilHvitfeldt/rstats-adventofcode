@@ -3,11 +3,9 @@ input <- "hxbxwxba"
 pass <- match(strsplit(input, "")[[1]], letters)
 
 increment0 <- function(x, i) {
-
   x[i] <- x[i] + 1
 
   if (any(x %in% c(9, 15, 12))) {
-
     which_min <- min(which(x %in% c(9, 15, 12)))
 
     x[which_min] <- x[which_min] + 1
@@ -17,12 +15,10 @@ increment0 <- function(x, i) {
   }
 
   if (x[i] == 27) {
-
     x[i] <- 1
     if (i > 1) {
       x <- increment0(x, i - 1)
     }
-
   }
   x
 }

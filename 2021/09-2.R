@@ -37,21 +37,22 @@ around <- function(row, col) {
 
 range_checker <- function(can) {
   !((can$row == 0) |
-      (can$row > row_length) |
-      (can$col == 0) |
-      (can$col > col_length))
+    (can$row > row_length) |
+    (can$col == 0) |
+    (can$col > col_length))
 }
 
 value_checker <- function(can, ref) {
   value <- input[can$row, can$col]
   last_value <- input[ref$row, ref$col]
 
-  if (value == 9) return(FALSE)
+  if (value == 9) {
+    return(FALSE)
+  }
   value > last_value
 }
 
 basin_size <- function(x) {
-
   candidates <- list(
     list(row = x[1], col = x[2])
   )

@@ -22,7 +22,9 @@ repeat {
     blocks <- blocks - 1
   }
 
-  if (paste(input, collapse = " ") %in% seen) break
+  if (paste(input, collapse = " ") %in% seen) {
+    break
+  }
   seen <- c(seen, paste(input, collapse = " "))
 }
 

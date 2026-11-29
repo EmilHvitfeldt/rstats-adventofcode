@@ -13,10 +13,12 @@ moves <- c(
 )
 flips <- input %>%
   str_extract_all("[ns]?[ew]") %>%
-  map(~moves[.x]) %>%
+  map(~ moves[.x]) %>%
   map(sum) %>%
   reduce(c)
 
 flips %>%
   table() %>%
-  {sum(. %% 2 == 1)}
+  {
+    sum(. %% 2 == 1)
+  }

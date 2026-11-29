@@ -1,18 +1,32 @@
 input <- readLines("2022/02-input")
 
-dict <- c(A = "rock", B = "paper", C = "scissors",
-          X = "lose", Y = "tie", Z = "win")
+dict <- c(
+  A = "rock",
+  B = "paper",
+  C = "scissors",
+  X = "lose",
+  Y = "tie",
+  Z = "win"
+)
 
 you <- dict[substr(input, 1, 1)]
 me <- dict[substr(input, 3, 3)]
 
 mat <- matrix(
-  c("scissors", "rock", "paper",
-    "paper", "scissors", "rock",
-    "rock", "paper", "scissors"),
-  byrow = TRUE, ncol = 3,
-  dimnames = list(c("lose", "win", "tie"),
-                  c("rock", "paper", "scissors"))
+  c(
+    "scissors",
+    "rock",
+    "paper",
+    "paper",
+    "scissors",
+    "rock",
+    "rock",
+    "paper",
+    "scissors"
+  ),
+  byrow = TRUE,
+  ncol = 3,
+  dimnames = list(c("lose", "win", "tie"), c("rock", "paper", "scissors"))
 )
 mat
 

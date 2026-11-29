@@ -15,7 +15,9 @@ numbers <- input |>
 cards <- rep(1, length(input))
 
 for (i in seq_along(cards)) {
-  if (i == 0) next
+  if (i == 0) {
+    next
+  }
   n <- cards[i]
 
   wins <- sum(winning[[i]] %in% numbers[[i]])

@@ -1,4 +1,8 @@
-input <- readr::read_delim("2016/20-input", delim = "-", col_names = c("min", "max"))
+input <- readr::read_delim(
+  "2016/20-input",
+  delim = "-",
+  col_names = c("min", "max")
+)
 
 input <- dplyr::arrange(input, min)
 

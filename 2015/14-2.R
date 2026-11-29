@@ -16,10 +16,10 @@ ditances <- map2_dfr(
   numbers,
   names(numbers),
   ~ data.frame(
-      location = flying_distance_cumsum(.x[1], .x[2], .x[3], 2503),
-      time = seq_len(2503),
-      reindeer = .y
-    )
+    location = flying_distance_cumsum(.x[1], .x[2], .x[3], 2503),
+    time = seq_len(2503),
+    reindeer = .y
+  )
 )
 
 ditances %>%

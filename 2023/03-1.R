@@ -27,7 +27,6 @@ around <- function(x, y, x_max = nrow(mat), y_max = ncol(mat)) {
   xs <- xs[xs <= x_max]
   ys <- ys[ys <= y_max]
 
-
   mat[xs, ys]
 }
 
@@ -65,5 +64,3 @@ for (i in seq_along(input)) {
 partnumbers |>
   as.numeric() |>
   sum()
-
-

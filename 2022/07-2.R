@@ -10,8 +10,12 @@ while (i <= length(input)) {
   if (input[i] == "$ ls") {
     repeat {
       i <- i + 1
-      if (i > length(input)) break
-      if (str_detect(input[i], "^\\$")) break
+      if (i > length(input)) {
+        break
+      }
+      if (str_detect(input[i], "^\\$")) {
+        break
+      }
       if (str_detect(input[i], "^dir")) {
         dir_name <- str_remove(input[i], "dir ")
         disk[[c(path, dir_name)]] <- list()
@@ -37,7 +41,9 @@ lists <- map_lgl(disk, is.list)
 unused_folders <- as.list(names(disk)[lists])
 
 repeat {
-  if (length(unused_folders) == 0) break
+  if (length(unused_folders) == 0) {
+    break
+  }
   path <- unused_folders[[1]]
   lists <- map_lgl(disk[[path]], is.list)
   if (any(lists)) {

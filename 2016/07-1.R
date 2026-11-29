@@ -11,7 +11,6 @@ TLS_check <- function(x) {
     paste(collapse = " ") %>%
     str_detect("([a-z])((?!\\1)[a-z])\\2\\1")
 
-
   outside & !inside
 }
 

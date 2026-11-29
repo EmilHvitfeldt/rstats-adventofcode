@@ -9,7 +9,7 @@ splitter <- function(x) {
 }
 
 setdiff_length <- function(x, y) {
-  lengths(map(x, ~setdiff(x[[which(y)]], .x)))
+  lengths(map(x, ~ setdiff(x[[which(y)]], .x)))
 }
 
 minus1 <- function(x) x - 1
@@ -27,7 +27,7 @@ solver <- function(lights, right) {
   x2 <- lengths(lights) == 5 & !x5 & !x3
 
   cont <- list(x0, x1, x2, x3, x4, x5, x6, x7, x8, x9) %>%
-    map(~lights[[which(.x)]]) %>%
+    map(~ lights[[which(.x)]]) %>%
     map(sort)
 
   right %>%

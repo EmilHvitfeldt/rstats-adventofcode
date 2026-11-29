@@ -1,8 +1,15 @@
 input <- readLines("2023/01-input")
 
 numbers <- c(
-  "one" = 1, "two" = 2, "three" = 3, "four" = 4, "five" = 5,
-  "six" = 6, "seven" = 7, "eight" = 8, "nine" = 9,
+  "one" = 1,
+  "two" = 2,
+  "three" = 3,
+  "four" = 4,
+  "five" = 5,
+  "six" = 6,
+  "seven" = 7,
+  "eight" = 8,
+  "nine" = 9,
   setNames(nm = 1:9)
 )
 srebmun <- numbers
@@ -16,6 +23,7 @@ get_digit <- function(x, ref) {
 }
 
 sum(
-  get_digit(input, numbers) * 10 +
-  get_digit(stringi::stri_reverse(input), srebmun)
+  get_digit(input, numbers) *
+    10 +
+    get_digit(stringi::stri_reverse(input), srebmun)
 )

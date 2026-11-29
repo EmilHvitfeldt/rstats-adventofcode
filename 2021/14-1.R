@@ -5,8 +5,13 @@ pairs <- readLines("2021/14-input")[-(1:2)]
 
 from <- str_sub(pairs, 1, 2)
 
-adj <- map(pairs, ~ c(paste0(str_sub(.x, 1, 1), str_sub(.x, -1, -1)),
-                      paste0(str_sub(.x, -1, -1), str_sub(.x, 2, 2))))
+adj <- map(
+  pairs,
+  ~ c(
+    paste0(str_sub(.x, 1, 1), str_sub(.x, -1, -1)),
+    paste0(str_sub(.x, -1, -1), str_sub(.x, 2, 2))
+  )
+)
 names(adj) <- from
 
 ref_counts <- counts <- set_names(integer(length(from)), from)

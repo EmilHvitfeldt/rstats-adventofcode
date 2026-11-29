@@ -7,8 +7,11 @@ valid_values <- input[seq(1, min(breaks) - 1)] %>%
   map(as.numeric) %>%
   map(~ c(seq(.x[1], .x[2]), seq(.x[3], .x[4])))
 
-tickets <- read.csv("2020/16-input", header = FALSE,
-                    skip = which(input == "nearby tickets:"))
+tickets <- read.csv(
+  "2020/16-input",
+  header = FALSE,
+  skip = which(input == "nearby tickets:")
+)
 
 all_valid_values <- unlist(valid_values)
 

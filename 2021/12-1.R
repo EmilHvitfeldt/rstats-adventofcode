@@ -12,14 +12,18 @@ last <- function(x) x[length(x)]
 
 add_next_step <- function(x) {
   last_x <- last(x)
-  if (last_x == "end") return(list(x))
+  if (last_x == "end") {
+    return(list(x))
+  }
   new_steps <- input$to[input$from == last_x]
 
-  map(new_steps, ~c(x, .x))
+  map(new_steps, ~ c(x, .x))
 }
 
 is_correct <- function(x) {
-  if (length(x) > 1 & last(x) == "start") return(FALSE)
+  if (length(x) > 1 & last(x) == "start") {
+    return(FALSE)
+  }
   x <- x[!x %in% c("end", "start")]
   tab <- table(x)
   tab_names <- names(tab)
@@ -44,7 +48,9 @@ old[[1]] <- "start"
 repeat {
   new <- grow(old)
 
-  if (identical(old, new)) break
+  if (identical(old, new)) {
+    break
+  }
   old <- new
 }
 

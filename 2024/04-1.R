@@ -19,7 +19,9 @@ right <- lapply(left, rev)
 
 nrow <- nrow(input)
 
-diag1 <- purrr::map(seq(-nrow - 1, nrow - 1), \(i) input[row(input) == (col(input) + i)])
+diag1 <- purrr::map(seq(-nrow - 1, nrow - 1), \(i) {
+  input[row(input) == (col(input) + i)]
+})
 diag2 <- purrr::map(seq(2, nrow * 2), \(i) input[row(input) + col(input) == i])
 
 diag3 <- lapply(diag1, rev)

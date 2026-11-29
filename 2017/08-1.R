@@ -32,5 +32,5 @@ str_split(input, " ") |>
   parse(text = _) |>
   eval()
 
-purrr::map_dbl(registers, ~eval(parse(text = .x))) |>
+purrr::map_dbl(registers, ~ eval(parse(text = .x))) |>
   max()

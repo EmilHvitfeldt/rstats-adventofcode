@@ -27,7 +27,6 @@ around <- function(x, y, x_max = nrow(mat), y_max = ncol(mat), MAT = mat) {
   xs <- xs[xs <= x_max]
   ys <- ys[ys <= y_max]
 
-
   MAT[xs, ys]
 }
 

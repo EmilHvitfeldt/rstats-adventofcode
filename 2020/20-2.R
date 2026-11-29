@@ -25,9 +25,9 @@ tile_sides <- map_dfr(tiles, tile_info)
 options(scipen = 999)
 joints <- inner_join(tile_sides, tile_sides, by = "side") %>%
   filter(id.x != id.y) %>%
-  transmute(pair = map2_chr(id.x, id.y, ~
-                              paste(sort(c(.x, .y)), collapse = " ")
-  )) %>%
+  transmute(
+    pair = map2_chr(id.x, id.y, ~ paste(sort(c(.x, .y)), collapse = " "))
+  ) %>%
   distinct() %>%
   separate(pair, c("a", "b"), " ")
 
@@ -61,7 +61,9 @@ repeat {
     unlist() %>%
     setdiff(current)
 
-  if(length(next_tile) == 0) break
+  if (length(next_tile) == 0) {
+    break
+  }
   used <- c(used, current)
   current <- next_tile
 }
@@ -73,7 +75,7 @@ places[11:2, 1] <- round[35:44]
 
 for (i in 2:11) {
   for (j in 2:11) {
-    partners <- c(places[i-1, j], places[i, j-1])
+    partners <- c(places[i - 1, j], places[i, j - 1])
 
     places[i, j] <- intersect(
       joints %>%
@@ -101,7 +103,7 @@ names(full_tiles) <- str_extract(tiles, "[0-9]+")
 
 rotate <- function(x) t(apply(x, 2, rev))
 
-all_tiles <- map(1:12, ~map(1:12, ~list()))
+all_tiles <- map(1:12, ~ map(1:12, ~ list()))
 
 all_tiles[[1]][[1]] <- full_tiles[[places[1, 1]]][, 10:1]
 
@@ -119,9 +121,12 @@ all_symmmetries <- list(
 for (i in 2:12) {
   tile <- full_tiles[[places[1, i]]]
 
-  tile_symmetries <- map(all_symmmetries, ~.x(tile))
+  tile_symmetries <- map(all_symmmetries, ~ .x(tile))
 
-  tile_which <- map_lgl(tile_symmetries, ~ all(all_tiles[[1]][[i - 1]][, 10] == .x[, 1]))
+  tile_which <- map_lgl(
+    tile_symmetries,
+    ~ all(all_tiles[[1]][[i - 1]][, 10] == .x[, 1])
+  )
 
   all_tiles[[1]][[i]] <- tile_symmetries[[which(tile_which)]]
 }
@@ -130,9 +135,12 @@ for (j in 2:12) {
   for (i in 1:12) {
     tile <- full_tiles[[places[j, i]]]
 
-    tile_symmetries <- map(all_symmmetries, ~.x(tile))
+    tile_symmetries <- map(all_symmmetries, ~ .x(tile))
 
-    tile_which <- map_lgl(tile_symmetries, ~ all(all_tiles[[j - 1]][[i]][10, ] == .x[1, ]))
+    tile_which <- map_lgl(
+      tile_symmetries,
+      ~ all(all_tiles[[j - 1]][[i]][10, ] == .x[1, ])
+    )
 
     all_tiles[[j]][[i]] <- tile_symmetries[[which(tile_which)]]
   }
@@ -144,7 +152,7 @@ get_inner <- function(x) {
   x[2:9, 2:9]
 }
 
-lake <- reduce(map(all_tiles, ~reduce(map(.x, get_inner), cbind)), rbind)
+lake <- reduce(map(all_tiles, ~ reduce(map(.x, get_inner), cbind)), rbind)
 
 monster <- c(
   "                  # ",
@@ -167,7 +175,7 @@ for (turn in 1:8) {
     }
   }
   lake <- rotate(lake)
-  if(turn == 4) {
+  if (turn == 4) {
     lake <- lake[, seq_len(nrow(lake))]
   }
 }

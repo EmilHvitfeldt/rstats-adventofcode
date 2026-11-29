@@ -4,6 +4,7 @@ library(tictoc)
 # Everything that took more than 10 seconds in aoc-timings.csv, plus
 # 2015/19-2.R, which samples rules at random and can loop forever.
 # Comments give elapsed seconds from aoc-timings.csv.
+# fmt: skip
 aoc_skip <- c(
   "2015/13-1.R", #   31
   "2015/13-2.R", #  272
@@ -36,11 +37,16 @@ aoc_script <- function(year, day, part) {
 # Day tabs are yellow when only one part is done and red when none are.
 aoc_tab_css <- function(year, days) {
   done <- function(part) file.exists(aoc_script(year, days, part))
-  status <- ifelse(done(1) & done(2), "", ifelse(done(1) | done(2), "#EBB626", "#D63131"))
+  status <- ifelse(
+    done(1) & done(2),
+    "",
+    ifelse(done(1) | done(2), "#EBB626", "#D63131")
+  )
   idx <- which(status != "")
   rules <- sprintf(
     ".panel-tabset > .nav-tabs .nav-item:nth-child(%d) .nav-link:not(.active) {color: %s !important;}",
-    idx, status[idx]
+    idx,
+    status[idx]
   )
   paste0("<style>\n", paste(rules, collapse = "\n"), "\n</style>")
 }
@@ -51,13 +57,23 @@ aoc_day <- function(year, day) {
     if (!file.exists(file)) {
       return(NULL)
     }
-    source_block <- c(sprintf("### Part %d", part), "", "```r", readLines(file), "```", "")
+    source_block <- c(
+      sprintf("### Part %d", part),
+      "",
+      "```r",
+      readLines(file),
+      "```",
+      ""
+    )
     run_chunk <- knitr::knit_child(
       text = c(
         "```{r}",
         "#| echo: false",
         sprintf("#| eval: %s", tolower(!file %in% aoc_skip)),
-        sprintf('tic(); tmp <- eval(parse(text = readLines("%s"))); toc(); if (inherits(tmp, "ggplot")) print(tmp)', file),
+        sprintf(
+          'tic(); tmp <- eval(parse(text = readLines("%s"))); toc(); if (inherits(tmp, "ggplot")) print(tmp)',
+          file
+        ),
         "```",
         ""
       ),

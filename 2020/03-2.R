@@ -4,7 +4,7 @@ input <- readLines("2020/03-input")
 
 # turn input into logical matrix
 mat <- strsplit(input, "") %>%
-  map(~.x == "#") %>%
+  map(~ .x == "#") %>%
   reduce(rbind)
 
 traverse <- function(mat, right, down) {

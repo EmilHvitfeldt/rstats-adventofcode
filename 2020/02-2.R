@@ -11,7 +11,6 @@ password_check_2 <- function(x) {
   loc2 <- str_sub(chars[2], numbers[2], numbers[2])
 
   sum(loc1 == chars[1], loc2 == chars[1]) == 1
-
 }
 
 sum(map_lgl(input, password_check_2))

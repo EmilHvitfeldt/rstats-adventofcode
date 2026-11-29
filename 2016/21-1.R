@@ -27,12 +27,16 @@ for (command in input) {
   }
   if (str_detect(command, "^rotate left")) {
     shift <- str_extract(command, "\\d") |> int()
-    if (shift == 0) next
+    if (shift == 0) {
+      next
+    }
     password <- c(password[-seq_len(shift)], password[seq_len(shift)])
   }
   if (str_detect(command, "^rotate right")) {
     shift <- str_extract(command, "\\d") |> int()
-    if (shift == 0) next
+    if (shift == 0) {
+      next
+    }
     password <- c(
       rev(rev(password)[seq_len(shift)]),
       rev(rev(password)[-seq_len(shift)])
@@ -46,12 +50,13 @@ for (command in input) {
       password <- c(element, password)
     } else if (pos[2] == password_len) {
       password <- c(password, element)
-    } else
+    } else {
       password <- c(
-        password[seq_len(pos[2]-1)],
+        password[seq_len(pos[2] - 1)],
         element,
-        password[seq(pos[2], password_len-1)]
+        password[seq(pos[2], password_len - 1)]
       )
+    }
   }
   if (str_detect(command, "^rotate based")) {
     letter <- str_sub(command, 36, 36)

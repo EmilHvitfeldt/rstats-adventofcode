@@ -15,7 +15,6 @@ for (i in seq_along(a)) {
 }
 
 for (i in 1:100) {
-
   pick1 <- a[current]
   pick2 <- a[pick1]
   pick3 <- a[pick2]
@@ -53,7 +52,7 @@ res <- numeric(length(a))
 res[1] <- 1
 
 for (i in 2:length(a)) {
-  res[i] <- a[res[i-1]]
+  res[i] <- a[res[i - 1]]
 }
 
 paste0(res[-1], collapse = "")

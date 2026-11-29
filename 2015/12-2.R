@@ -3,9 +3,13 @@ input <- readLines("2015/12_input")
 library(stringr)
 
 check_red <- function(x) {
-  if (length(x) > 1) return(FALSE)
+  if (length(x) > 1) {
+    return(FALSE)
+  }
 
-  if (is.list(x)) return(FALSE)
+  if (is.list(x)) {
+    return(FALSE)
+  }
 
   x == "red"
 }
@@ -14,7 +18,9 @@ parse_red <- function(input) {
   repeat {
     end <- str_locate(input, "\\}")[1, 1]
 
-    if (all(is.na(end))) break
+    if (all(is.na(end))) {
+      break
+    }
 
     starts <- str_locate_all(input, "\\{")[[1]][, 1]
     start <- max(starts[starts < end])

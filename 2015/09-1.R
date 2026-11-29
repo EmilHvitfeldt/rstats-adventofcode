@@ -16,8 +16,14 @@ rownames(dist_mat) <- city_names
 
 for (row in seq_len(nrow(input_tbl))) {
   dat <- input_tbl[row, ]
-  dist_mat[match(dat$from, city_names), match(dat$to, city_names)] <- dat$distance
-  dist_mat[match(dat$to, city_names), match(dat$from, city_names)] <- dat$distance
+  dist_mat[
+    match(dat$from, city_names),
+    match(dat$to, city_names)
+  ] <- dat$distance
+  dist_mat[
+    match(dat$to, city_names),
+    match(dat$from, city_names)
+  ] <- dat$distance
 }
 
 all_paths <- input_tbl %>%

@@ -25,15 +25,16 @@ for (i in seq_len(nrow(a_loc))) {
   if (x == 1 || x == nrow(input) || y == 1 || y == nrow(input)) {
     next
   }
-  
+
   x_values <- paste0(
-    input[x + 1, y + 1], input[x + 1, y - 1], 
-    input[x - 1, y - 1], input[x - 1, y + 1],
+    input[x + 1, y + 1],
+    input[x + 1, y - 1],
+    input[x - 1, y - 1],
+    input[x - 1, y + 1],
     collapse = ""
   )
-  
-  valid <- c("MMSS", "MSSM", "SSMM", "SMMS")
 
+  valid <- c("MMSS", "MSSM", "SSMM", "SMMS")
 
   if (x_values %in% valid) {
     count <- count + 1

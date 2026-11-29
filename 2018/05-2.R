@@ -11,7 +11,9 @@ reduce_poly <- function(x, string) {
   new <- old <- string
   repeat {
     new <- str_remove_all(old, void_regex)
-    if (new == old) break
+    if (new == old) {
+      break
+    }
     old <- new
   }
 

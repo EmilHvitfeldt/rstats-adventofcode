@@ -32,11 +32,11 @@ fix_order <- function(rule, update) {
   matches <- match(rule, update)
   before <- matches[1]
   after <- matches[2]
-  
+
   before_inds <- setdiff(seq(1, before), after)
-  
+
   after_inds <- setdiff(seq_along(update), c(before_inds, after))
-  
+
   new_order <- c(before_inds, after, after_inds)
   update[new_order]
 }

@@ -18,7 +18,9 @@ value <- 1
 
 ring <- 0
 repeat {
-  if (value > input) break
+  if (value > input) {
+    break
+  }
   ring <- ring + 1
 
   # right (advance)
@@ -27,7 +29,9 @@ repeat {
   value <- get_sum(loc, values)
   values[paste0(loc, collapse = "_")] <- value
   cat("loc:", loc, "value:", value, "\n")
-  if (value > input) break
+  if (value > input) {
+    break
+  }
 
   # go up
   while (value <= input) {
@@ -36,7 +40,9 @@ repeat {
     value <- get_sum(loc, values)
     values[paste0(loc, collapse = "_")] <- value
     cat("loc:", loc, "value:", value, "\n")
-    if (identical(loc, c(ring, ring))) break
+    if (identical(loc, c(ring, ring))) {
+      break
+    }
     if (value > input) break
   }
 
@@ -47,7 +53,9 @@ repeat {
     value <- get_sum(loc, values)
     values[paste0(loc, collapse = "_")] <- value
     cat("loc:", loc, "value:", value, "\n")
-    if (identical(loc, c(-ring, ring))) break
+    if (identical(loc, c(-ring, ring))) {
+      break
+    }
     if (value > input) break
   }
 
@@ -58,7 +66,9 @@ repeat {
     value <- get_sum(loc, values)
     values[paste0(loc, collapse = "_")] <- value
     cat("loc:", loc, "value:", value, "\n")
-    if (identical(loc, c(-ring, -ring))) break
+    if (identical(loc, c(-ring, -ring))) {
+      break
+    }
     if (value > input) break
   }
 
@@ -69,7 +79,9 @@ repeat {
     value <- get_sum(loc, values)
     values[paste0(loc, collapse = "_")] <- value
     cat("loc:", loc, "value:", value, "\n")
-    if (identical(loc, c(ring, -ring))) break
+    if (identical(loc, c(ring, -ring))) {
+      break
+    }
     if (value > input) break
   }
 }

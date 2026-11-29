@@ -7,7 +7,7 @@ rect <- function(grid, x, y) {
 
 rotate <- function(x, by) {
   len <- length(x)
-  x[c(seq(len - by + 1, len), seq(1, len -by))]
+  x[c(seq(len - by + 1, len), seq(1, len - by))]
 }
 
 rotate_column <- function(grid, column, by) {
@@ -29,9 +29,9 @@ for (i in seq_along(input)) {
   if (action == "rect") {
     grid <- rect(grid, dims[2], dims[1])
   } else if (action == "row") {
-    grid <- rotate_row(grid, dims[1]+1, dims[2])
+    grid <- rotate_row(grid, dims[1] + 1, dims[2])
   } else if (action == "column") {
-    grid <- rotate_column(grid, dims[1]+1, dims[2])
+    grid <- rotate_column(grid, dims[1] + 1, dims[2])
   }
 }
 

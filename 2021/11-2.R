@@ -23,11 +23,13 @@ repeat {
   repeat {
     new_flashes <- which((input * !flashed) > 9, arr.ind = TRUE)
 
-    if (nrow(new_flashes) == 0) break
+    if (nrow(new_flashes) == 0) {
+      break
+    }
 
     flashed <- flashed | (input > 9)
 
-    bursts <- map(seq_len(nrow(new_flashes)), ~around(new_flashes[.x, ])) |>
+    bursts <- map(seq_len(nrow(new_flashes)), ~ around(new_flashes[.x, ])) |>
       purrr::reduce(rbind)
 
     for (i in seq_len(nrow(bursts))) {
@@ -36,7 +38,7 @@ repeat {
   }
   input[flashed] <- 0
 
-  if(all(flashed)) break
+  if (all(flashed)) break
 }
 
 step

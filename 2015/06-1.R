@@ -12,7 +12,7 @@ for (direction in input) {
   y_range <- coord[2]:coord[4]
 
   if (command == "toggle") {
-    mat[x_range, y_range] <-!mat[x_range, y_range]
+    mat[x_range, y_range] <- !mat[x_range, y_range]
   } else if (command == "turn on") {
     mat[x_range, y_range] <- TRUE
   } else if (command == "turn off") {

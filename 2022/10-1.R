@@ -6,7 +6,6 @@ cycles <- 0
 for (i in input) {
   if (i == "noop") {
     cycles <- c(cycles, X)
-
   } else {
     cycles <- c(cycles, X)
     cycles <- c(cycles, X)

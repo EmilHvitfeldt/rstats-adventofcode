@@ -45,7 +45,6 @@ while (!done) {
       ranges[[1]] <- combine(ranges[[1]], ranges[[id]])
       ranges[[id]] <- NULL
     }
-
   }
 }
 

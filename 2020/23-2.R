@@ -5,11 +5,10 @@ a <- numeric(length(input))
 
 input_len <- length(input)
 
-a <- c(3, 5, 8, 7, 9, 1, 6, 2, 10,  seq(11, 1000000), 4)
+a <- c(3, 5, 8, 7, 9, 1, 6, 2, 10, seq(11, 1000000), 4)
 
 tictoc::tic()
 for (i in 1:10000000) {
-
   pick1 <- a[current]
   pick2 <- a[pick1]
   pick3 <- a[pick2]

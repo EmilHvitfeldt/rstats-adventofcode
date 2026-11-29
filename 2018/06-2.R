@@ -3,18 +3,17 @@ library(stringr)
 
 input <- readLines("2018/06-input")
 
-point <- str_match(input, "(?<x>[0-9]+), (?<y>[0-9]+)")[,-1]
+point <- str_match(input, "(?<x>[0-9]+), (?<y>[0-9]+)")[, -1]
 point <- apply(point, 2, as.numeric)
 
 make_range <- function(x) {
-  r <- range(point[,"x"])
-  seq(r[1]- 100, r[2] + 100)
+  r <- range(point[, "x"])
+  seq(r[1] - 100, r[2] + 100)
 }
 
-grid <- expand.grid(X = make_range(point[,"x"]), Y = make_range(point[,"y"]))
+grid <- expand.grid(X = make_range(point[, "x"]), Y = make_range(point[, "y"]))
 
 classify <- function(x, y) {
-
   dists <- abs(point[, "x"] - x) + abs(point[, "y"] - y)
 
   which_min <- which(dists == min(dists))

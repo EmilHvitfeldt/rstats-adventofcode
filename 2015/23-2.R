@@ -8,7 +8,9 @@ computer <- function(a, b, input) {
   loc <- 1
   reg <- list(a = as.integer64(a), b = as.integer64(b))
   repeat {
-    if (loc > length(input)) break
+    if (loc > length(input)) {
+      break
+    }
     ins <- stringr::str_sub(input[loc], 1, 3)
 
     if (ins == "jio") {
@@ -21,13 +23,11 @@ computer <- function(a, b, input) {
       } else {
         loc <- loc + 1
       }
-
     } else if (ins == "inc") {
       regis_id <- str_remove(input[loc], ".{4}")
-      reg[[regis_id]] <-reg[[regis_id]] + 1
+      reg[[regis_id]] <- reg[[regis_id]] + 1
       loc <- loc + 1
     } else if (ins == "tpl") {
-
       regis_id <- str_remove(input[loc], ".{4}")
       reg[[regis_id]] <- reg[[regis_id]] * 3
       loc <- loc + 1
@@ -39,7 +39,7 @@ computer <- function(a, b, input) {
         str_split(", \\+{0,1}") %>%
         .[[1]]
 
-      if((reg[[parts[1]]] %% 2) == 0) {
+      if ((reg[[parts[1]]] %% 2) == 0) {
         loc <- loc + as.numeric(parts[2])
       } else {
         loc <- loc + 1

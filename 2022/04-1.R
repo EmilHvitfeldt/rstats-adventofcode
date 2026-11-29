@@ -9,7 +9,7 @@ contain <- function(x) {
   seq2 <- seq(x[3], x[4])
 
   length(setdiff(seq1, seq2)) == 0 ||
-  length(setdiff(seq2, seq1)) == 0
+    length(setdiff(seq2, seq1)) == 0
 }
 
 map_lgl(input, contain) |> sum()

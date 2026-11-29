@@ -17,12 +17,16 @@ space <- expand_grid(x = seq(1, 20), y = seq(1, 20), z = seq(1, 20)) %>%
 
 find_neighbors <- function(dat) {
   space %>%
-    filter(abs(x - dat$x) <= 1, abs(y - dat$y) <= 1, abs(z - dat$z) <= 1,
-           !(x == dat$x & y == dat$y & z == dat$z)) %>%
+    filter(
+      abs(x - dat$x) <= 1,
+      abs(y - dat$y) <= 1,
+      abs(z - dat$z) <= 1,
+      !(x == dat$x & y == dat$y & z == dat$z)
+    ) %>%
     pull(row)
 }
 
-all_neighbors <- map(seq_len(nrow(space)), ~find_neighbors(space[.x, ]))
+all_neighbors <- map(seq_len(nrow(space)), ~ find_neighbors(space[.x, ]))
 
 next_state <- function(x, nbs) {
   if (x == "#") {
@@ -40,7 +44,7 @@ next_state <- function(x, nbs) {
   }
 }
 
-for(iter in 1:6) {
+for (iter in 1:6) {
   all_neighbors_states <- map(all_neighbors, ~ space$state[.x])
   space$state <- map2_chr(space$state, all_neighbors_states, next_state)
 }

@@ -9,4 +9,3 @@ order_letters <- function(x) {
 }
 
 sum(map_lgl(passwords, ~ all(table(map_chr(.x, order_letters)) == 1)))
-

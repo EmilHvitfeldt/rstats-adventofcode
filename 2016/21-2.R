@@ -27,12 +27,16 @@ shuffle <- function(password) {
     }
     if (str_detect(command, "^rotate left")) {
       shift <- str_extract(command, "\\d") |> int()
-      if (shift == 0) next
+      if (shift == 0) {
+        next
+      }
       password <- c(password[-seq_len(shift)], password[seq_len(shift)])
     }
     if (str_detect(command, "^rotate right")) {
       shift <- str_extract(command, "\\d") |> int()
-      if (shift == 0) next
+      if (shift == 0) {
+        next
+      }
       password <- c(
         rev(rev(password)[seq_len(shift)]),
         rev(rev(password)[-seq_len(shift)])
@@ -46,12 +50,13 @@ shuffle <- function(password) {
         password <- c(element, password)
       } else if (pos[2] == password_len) {
         password <- c(password, element)
-      } else
+      } else {
         password <- c(
-          password[seq_len(pos[2]-1)],
+          password[seq_len(pos[2] - 1)],
           element,
-          password[seq(pos[2], password_len-1)]
+          password[seq(pos[2], password_len - 1)]
         )
+      }
     }
     if (str_detect(command, "^rotate based")) {
       letter <- str_sub(command, 36, 36)
@@ -72,7 +77,16 @@ shuffle <- function(password) {
   paste(password, collapse = "")
 }
 
-expand.grid(letters[1:8], letters[1:8], letters[1:8], letters[1:8], letters[1:8], letters[1:8],letters[1:8], letters[1:8])
+expand.grid(
+  letters[1:8],
+  letters[1:8],
+  letters[1:8],
+  letters[1:8],
+  letters[1:8],
+  letters[1:8],
+  letters[1:8],
+  letters[1:8]
+)
 
 
 library(combinat)

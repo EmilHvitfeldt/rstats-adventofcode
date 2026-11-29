@@ -9,13 +9,17 @@ replace <- mat
 repeat {
   for (i in seq_len(nrow(mat))) {
     for (j in seq_len(ncol(mat))) {
-      if (mat[i, j] == ".") next
+      if (mat[i, j] == ".") {
+        next
+      }
 
       temp_mat <- mat
       temp_mat[i, j] <- ""
 
-      conv <- temp_mat[seq(max(i-1, 1), min(i+1, nrow(mat))),
-                       seq(max(j-1, 1), min(j+1, ncol(mat)))]
+      conv <- temp_mat[
+        seq(max(i - 1, 1), min(i + 1, nrow(mat))),
+        seq(max(j - 1, 1), min(j + 1, ncol(mat)))
+      ]
 
       if (mat[i, j] == "L") {
         if (all(conv != "#")) {
@@ -31,7 +35,9 @@ repeat {
     }
   }
 
-  if (identical(mat, replace)) break
+  if (identical(mat, replace)) {
+    break
+  }
   mat <- replace
 }
 
