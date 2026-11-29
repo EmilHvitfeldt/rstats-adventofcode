@@ -3,22 +3,23 @@ library(tictoc)
 # Scripts that are shown but not run when rendering (too slow for now).
 # Everything that took more than 10 seconds in aoc-timings.csv, plus
 # 2015/19-2.R, which samples rules at random and can loop forever.
+# Comments give elapsed seconds from aoc-timings.csv.
 aoc_skip <- c(
-  "2015/13-1.R",
-  "2015/13-2.R",
-  "2015/19-2.R",
-  "2015/20-1.R",
-  "2015/20-2.R",
-  "2016/05-1.R",
-  "2016/05-2.R",
-  "2016/12-2.R",
-  "2016/14-1.R",
-  "2016/14-2.R",
-  "2016/16-2.R",
-  "2016/18-2.R",
-  "2016/21-2.R",
-  "2018/01-2.R",
-  "2018/05-2.R"
+  "2015/13-1.R", #   31
+  "2015/13-2.R", #  272
+  "2015/19-2.R", #    0 when it works, random so it can hang
+  "2015/20-1.R", #   68
+  "2015/20-2.R", #   73
+  "2016/05-1.R", #  155
+  "2016/05-2.R", #  242
+  "2016/12-2.R", #   22
+  "2016/14-1.R", #   22
+  "2016/14-2.R", #  148
+  "2016/16-2.R", #   38
+  "2016/18-2.R", #   44
+  "2016/21-2.R", # 1342
+  "2018/01-2.R", #  109
+  "2018/05-2.R"  #  126
 )
 
 # Emit one day's tab: Part 1 / Part 2 showing the source of YYYY/DD-P.R
