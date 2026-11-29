@@ -1,0 +1,105 @@
+---
+title: "My 2026 Solutions"
+---
+
+```{r}
+#| label: setup
+#| include: false
+source("R/aoc.R")
+```
+
+```{r}
+#| label: tab-colors
+#| echo: false
+#| output: asis
+cat(aoc_tab_css(2026, 1:12))
+```
+
+::: {.panel-tabset}
+
+```{r}
+#| label: day01
+#| echo: false
+#| output: asis
+aoc_year(2026, 1)
+```
+
+```{r}
+#| label: day02
+#| echo: false
+#| output: asis
+aoc_year(2026, 2)
+```
+
+```{r}
+#| label: day03
+#| echo: false
+#| output: asis
+aoc_year(2026, 3)
+```
+
+```{r}
+#| label: day04
+#| echo: false
+#| output: asis
+aoc_year(2026, 4)
+```
+
+```{r}
+#| label: day05
+#| echo: false
+#| output: asis
+aoc_year(2026, 5)
+```
+
+```{r}
+#| label: day06
+#| echo: false
+#| output: asis
+aoc_year(2026, 6)
+```
+
+```{r}
+#| label: day07
+#| echo: false
+#| output: asis
+aoc_year(2026, 7)
+```
+
+```{r}
+#| label: day08
+#| echo: false
+#| output: asis
+aoc_year(2026, 8)
+```
+
+```{r}
+#| label: day09
+#| echo: false
+#| output: asis
+aoc_year(2026, 9)
+```
+
+```{r}
+#| label: day10
+#| echo: false
+#| output: asis
+aoc_year(2026, 10)
+```
+
+```{r}
+#| label: day11
+#| echo: false
+#| output: asis
+aoc_year(2026, 11)
+```
+
+```{r}
+#| label: day12
+#| echo: false
+#| output: asis
+aoc_year(2026, 12)
+```
+
+:::
+

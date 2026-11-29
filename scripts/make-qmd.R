@@ -46,3 +46,4 @@ for (year in 2015:2024) {
   make_qmd(year)
 }
 make_qmd(2025, days = 1:12)
+make_qmd(2026, days = 1:12)
