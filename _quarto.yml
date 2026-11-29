@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: docs
+  execute-dir: project
+  render:
+    - index.qmd
+    - "20*.qmd"
+
+website:
+  title: "R Advent Of Code"
+  description: "Emil Hvitfeldt's Advent of Code solutions in R"
+  repo-url: https://github.com/emilhvitfeldt/rstats-adventofcode
+  navbar:
+    background: "#0f0f23"
+    left:
+      - text: "2015"
+        href: 2015.qmd
+      - text: "2016"
+        href: 2016.qmd
+      - text: "2017"
+        href: 2017.qmd
+      - text: "2018"
+        href: 2018.qmd
+      - text: "2019"
+        href: 2019.qmd
+      - text: "2020"
+        href: 2020.qmd
+      - text: "2021"
+        href: 2021.qmd
+      - text: "2022"
+        href: 2022.qmd
+      - text: "2023"
+        href: 2023.qmd
+      - text: "2024"
+        href: 2024.qmd
+      - text: "2025"
+        href: 2025.qmd
+
+format:
+  html:
+    theme: [darkly, custom.scss]
+    code-copy: true
+    toc: false
+
+execute:
+  freeze: auto

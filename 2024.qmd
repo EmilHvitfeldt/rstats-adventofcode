@@ -1,0 +1,196 @@
+---
+title: "My 2024 Solutions"
+---
+
+```{r}
+#| label: setup
+#| include: false
+source("R/aoc.R")
+```
+
+```{r}
+#| label: tab-colors
+#| echo: false
+#| output: asis
+cat(aoc_tab_css(2024, 1:25))
+```
+
+::: {.panel-tabset}
+
+```{r}
+#| label: day01
+#| echo: false
+#| output: asis
+aoc_year(2024, 1)
+```
+
+```{r}
+#| label: day02
+#| echo: false
+#| output: asis
+aoc_year(2024, 2)
+```
+
+```{r}
+#| label: day03
+#| echo: false
+#| output: asis
+aoc_year(2024, 3)
+```
+
+```{r}
+#| label: day04
+#| echo: false
+#| output: asis
+aoc_year(2024, 4)
+```
+
+```{r}
+#| label: day05
+#| echo: false
+#| output: asis
+aoc_year(2024, 5)
+```
+
+```{r}
+#| label: day06
+#| echo: false
+#| output: asis
+aoc_year(2024, 6)
+```
+
+```{r}
+#| label: day07
+#| echo: false
+#| output: asis
+aoc_year(2024, 7)
+```
+
+```{r}
+#| label: day08
+#| echo: false
+#| output: asis
+aoc_year(2024, 8)
+```
+
+```{r}
+#| label: day09
+#| echo: false
+#| output: asis
+aoc_year(2024, 9)
+```
+
+```{r}
+#| label: day10
+#| echo: false
+#| output: asis
+aoc_year(2024, 10)
+```
+
+```{r}
+#| label: day11
+#| echo: false
+#| output: asis
+aoc_year(2024, 11)
+```
+
+```{r}
+#| label: day12
+#| echo: false
+#| output: asis
+aoc_year(2024, 12)
+```
+
+```{r}
+#| label: day13
+#| echo: false
+#| output: asis
+aoc_year(2024, 13)
+```
+
+```{r}
+#| label: day14
+#| echo: false
+#| output: asis
+aoc_year(2024, 14)
+```
+
+```{r}
+#| label: day15
+#| echo: false
+#| output: asis
+aoc_year(2024, 15)
+```
+
+```{r}
+#| label: day16
+#| echo: false
+#| output: asis
+aoc_year(2024, 16)
+```
+
+```{r}
+#| label: day17
+#| echo: false
+#| output: asis
+aoc_year(2024, 17)
+```
+
+```{r}
+#| label: day18
+#| echo: false
+#| output: asis
+aoc_year(2024, 18)
+```
+
+```{r}
+#| label: day19
+#| echo: false
+#| output: asis
+aoc_year(2024, 19)
+```
+
+```{r}
+#| label: day20
+#| echo: false
+#| output: asis
+aoc_year(2024, 20)
+```
+
+```{r}
+#| label: day21
+#| echo: false
+#| output: asis
+aoc_year(2024, 21)
+```
+
+```{r}
+#| label: day22
+#| echo: false
+#| output: asis
+aoc_year(2024, 22)
+```
+
+```{r}
+#| label: day23
+#| echo: false
+#| output: asis
+aoc_year(2024, 23)
+```
+
+```{r}
+#| label: day24
+#| echo: false
+#| output: asis
+aoc_year(2024, 24)
+```
+
+```{r}
+#| label: day25
+#| echo: false
+#| output: asis
+aoc_year(2024, 25)
+```
+
+:::
+
