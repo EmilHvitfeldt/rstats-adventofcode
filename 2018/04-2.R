@@ -26,9 +26,9 @@ sleep_calc <- function(x) {
 
 sleep_sched <- tibble(shift, guard_id, inst, times) %>%
   group_by(guard_id, shift) %>%
-  summarise(
+  reframe(
     minute = 0:59,
-    slept = sleep_calc(times), .groups = "drop")
+    slept = sleep_calc(times))
 
 sleep_sched %>%
   filter(slept == 1) %>%
