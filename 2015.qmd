@@ -1,0 +1,196 @@
+---
+title: "My 2015 Solutions"
+---
+
+```{r}
+#| label: setup
+#| include: false
+source("R/aoc.R")
+```
+
+```{r}
+#| label: tab-colors
+#| echo: false
+#| output: asis
+cat(aoc_tab_css(2015, 1:25))
+```
+
+::: {.panel-tabset}
+
+```{r}
+#| label: day01
+#| echo: false
+#| output: asis
+aoc_year(2015, 1)
+```
+
+```{r}
+#| label: day02
+#| echo: false
+#| output: asis
+aoc_year(2015, 2)
+```
+
+```{r}
+#| label: day03
+#| echo: false
+#| output: asis
+aoc_year(2015, 3)
+```
+
+```{r}
+#| label: day04
+#| echo: false
+#| output: asis
+aoc_year(2015, 4)
+```
+
+```{r}
+#| label: day05
+#| echo: false
+#| output: asis
+aoc_year(2015, 5)
+```
+
+```{r}
+#| label: day06
+#| echo: false
+#| output: asis
+aoc_year(2015, 6)
+```
+
+```{r}
+#| label: day07
+#| echo: false
+#| output: asis
+aoc_year(2015, 7)
+```
+
+```{r}
+#| label: day08
+#| echo: false
+#| output: asis
+aoc_year(2015, 8)
+```
+
+```{r}
+#| label: day09
+#| echo: false
+#| output: asis
+aoc_year(2015, 9)
+```
+
+```{r}
+#| label: day10
+#| echo: false
+#| output: asis
+aoc_year(2015, 10)
+```
+
+```{r}
+#| label: day11
+#| echo: false
+#| output: asis
+aoc_year(2015, 11)
+```
+
+```{r}
+#| label: day12
+#| echo: false
+#| output: asis
+aoc_year(2015, 12)
+```
+
+```{r}
+#| label: day13
+#| echo: false
+#| output: asis
+aoc_year(2015, 13)
+```
+
+```{r}
+#| label: day14
+#| echo: false
+#| output: asis
+aoc_year(2015, 14)
+```
+
+```{r}
+#| label: day15
+#| echo: false
+#| output: asis
+aoc_year(2015, 15)
+```
+
+```{r}
+#| label: day16
+#| echo: false
+#| output: asis
+aoc_year(2015, 16)
+```
+
+```{r}
+#| label: day17
+#| echo: false
+#| output: asis
+aoc_year(2015, 17)
+```
+
+```{r}
+#| label: day18
+#| echo: false
+#| output: asis
+aoc_year(2015, 18)
+```
+
+```{r}
+#| label: day19
+#| echo: false
+#| output: asis
+aoc_year(2015, 19)
+```
+
+```{r}
+#| label: day20
+#| echo: false
+#| output: asis
+aoc_year(2015, 20)
+```
+
+```{r}
+#| label: day21
+#| echo: false
+#| output: asis
+aoc_year(2015, 21)
+```
+
+```{r}
+#| label: day22
+#| echo: false
+#| output: asis
+aoc_year(2015, 22)
+```
+
+```{r}
+#| label: day23
+#| echo: false
+#| output: asis
+aoc_year(2015, 23)
+```
+
+```{r}
+#| label: day24
+#| echo: false
+#| output: asis
+aoc_year(2015, 24)
+```
+
+```{r}
+#| label: day25
+#| echo: false
+#| output: asis
+aoc_year(2015, 25)
+```
+
+:::
+
