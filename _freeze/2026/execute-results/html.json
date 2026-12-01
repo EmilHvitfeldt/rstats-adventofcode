@@ -1,0 +1,15 @@
+{
+  "hash": "a52a0055a6a90c4c1772a45a9fec31bd",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"My 2026 Solutions\"\n---\n\n\n\n<style>\n.panel-tabset > .nav-tabs .nav-item:nth-child(2) .nav-link:not(.active) {color: #D63131 !important;}\n.panel-tabset > .nav-tabs .nav-item:nth-child(3) .nav-link:not(.active) {color: #D63131 !important;}\n.panel-tabset > .nav-tabs .nav-item:nth-child(4) .nav-link:not(.active) {color: #D63131 !important;}\n.panel-tabset > .nav-tabs .nav-item:nth-child(5) .nav-link:not(.active) {color: #D63131 !important;}\n.panel-tabset > .nav-tabs .nav-item:nth-child(6) .nav-link:not(.active) {color: #D63131 !important;}\n.panel-tabset > .nav-tabs .nav-item:nth-child(7) .nav-link:not(.active) {color: #D63131 !important;}\n.panel-tabset > .nav-tabs .nav-item:nth-child(8) .nav-link:not(.active) {color: #D63131 !important;}\n.panel-tabset > .nav-tabs .nav-item:nth-child(9) .nav-link:not(.active) {color: #D63131 !important;}\n.panel-tabset > .nav-tabs .nav-item:nth-child(10) .nav-link:not(.active) {color: #D63131 !important;}\n.panel-tabset > .nav-tabs .nav-item:nth-child(11) .nav-link:not(.active) {color: #D63131 !important;}\n.panel-tabset > .nav-tabs .nav-item:nth-child(12) .nav-link:not(.active) {color: #D63131 !important;}\n</style>\n\n::: {.panel-tabset}\n\n## Day 1\n\n### Part 1\n\n```r\nlibrary(stringr)\ninput <- scan(\"2026/01-input\")\n\ninput |>\n  table() |>\n  sort() |>\n  tail(3) |>\n  names() |>\n  as.numeric() |>\n  prod()\n```\n\n\n\n::: {.cell}\n::: {.cell-output .cell-output-stdout}\n\n```\n0.028 sec elapsed\n```\n\n\n:::\n:::\n\n\n\n### Part 2\n\n```r\nlibrary(stringr)\ninput <- scan(\"2026/01-input\")\n\ninput |>\n  table() |>\n  sort() |>\n  head(3) |>\n  names() |>\n  as.numeric() |>\n  prod()\n```\n\n\n\n::: {.cell}\n::: {.cell-output .cell-output-stdout}\n\n```\n0.001 sec elapsed\n```\n\n\n:::\n:::\n\n## Day 2\n\n## Day 3\n\n## Day 4\n\n## Day 5\n\n## Day 6\n\n## Day 7\n\n## Day 8\n\n## Day 9\n\n## Day 10\n\n## Day 11\n\n## Day 12\n\n:::\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
