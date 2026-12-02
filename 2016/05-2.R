@@ -9,7 +9,7 @@ password <- list()
 repeat {
   i <- i + 1
   hash <- md5(paste0(input, i), serialize = FALSE)
-  if (stringr::str_sub(hash, 1, 5) == "00000") {
+  if (any(startsWith(hash, "00000"))) {
     location <- stringr::str_sub(hash, 6, 6)
     if (!(location %in% as.character(0:7))) {
       next
