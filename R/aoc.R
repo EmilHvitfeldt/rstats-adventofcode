@@ -18,8 +18,7 @@ aoc_skip <- c(
   "2016/14-2.R", #  148
   "2016/16-2.R", #   38
   "2016/18-2.R", #   44
-  "2016/21-2.R", # 1342
-  "2018/05-2.R"  #  126
+  "2016/21-2.R"  # 1342
 )
 
 # Emit one day's tab: Part 1 / Part 2 showing the source of YYYY/DD-P.R
