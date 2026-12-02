@@ -6,19 +6,22 @@ voids <- c(paste0(letters, LETTERS), paste0(LETTERS, letters))
 
 void_regex <- paste0("(", paste(voids, collapse = "|"), ")")
 
-reduce_poly <- function(x, string) {
-  string <- str_remove_all(string, x)
-  new <- old <- string
+reduce_poly <- function(string) {
+  old <- string
   repeat {
     new <- str_remove_all(old, void_regex)
     if (new == old) {
-      break
+      return(new)
     }
     old <- new
   }
-
-  nchar(new)
 }
 
-purrr::map_int(paste0("(", letters, "|", LETTERS, ")"), reduce_poly, input) |>
+reduced <- reduce_poly(input)
+
+remove_and_reduce <- function(x) {
+  nchar(reduce_poly(str_remove_all(reduced, x)))
+}
+
+purrr::map_int(paste0("(", letters, "|", LETTERS, ")"), remove_and_reduce) |>
   min()
