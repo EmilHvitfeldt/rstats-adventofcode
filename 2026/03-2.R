@@ -22,9 +22,9 @@ for (size in 2:input_size) {
       for (z in seq(0, size - 2)) {
         if (
           input[x, y + z] == "#" &&
-          input[x + z, y + size - 1] == "#" &&
-          input[x + size - 1, y + size - 1 - z] == "#" &&
-          input[x + size - 1 - z, y] == "#"
+            input[x + z, y + size - 1] == "#" &&
+            input[x + size - 1, y + size - 1 - z] == "#" &&
+            input[x + size - 1 - z, y] == "#"
         ) {
           count <- count + 1
         }
