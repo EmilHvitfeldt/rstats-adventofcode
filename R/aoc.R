@@ -6,8 +6,6 @@ library(tictoc)
 # Comments give elapsed seconds from aoc-timings.csv.
 # fmt: skip
 aoc_skip <- c(
-  "2015/13-1.R", #   31
-  "2015/13-2.R", #  272
   "2015/19-2.R", #    0 when it works, random so it can hang
   "2015/20-1.R", #   68
   "2015/20-2.R", #   73
